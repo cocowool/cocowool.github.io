@@ -36,7 +36,10 @@ tag:
 
 ## 友情链接
 
-* [Python爬虫与数据挖掘](http://pdcfighting.com)
 * [yichen的信安知识库](https://www.yuque.com/hxfqg9)
-* [copyfuture](https://copyfuture.com)
 * [轰隆隆小站](https://www.honglonglong.com/)
+
+
+## 过期的友链
+* [～～Python爬虫与数据挖掘～～]()
+* [～～copyfuture～～]()
