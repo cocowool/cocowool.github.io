@@ -8,7 +8,7 @@
 
 <title>Mysql运行模式及1690错误处理 · 大江小浪</title>
 <meta name="description" content="经过查询，发现这个错误的原因是两个时间字段进行**减法**运算时，如果有一个时间为**0000-00-00**时造成的，根本原因是因为这样减法的结果会超过Mysql数值字段的范围，从而触发1690报错。">
-
+<meta name="keywords" content="mysql,mysql运行模式,mysql 1690错误">
 <link rel="canonical" href="http://www.popsite.cn/2017/04/05/20170405-mysql-sql-mode/">
 
 <!-- 站点信息 -->
@@ -85,7 +85,7 @@
     <h1>Mysql运行模式及1690错误处理</h1>
 
     <div class="post-meta">
-      发布于2017-04-05<span class="dot">·</span>更新于 2026-12-09<span class="dot">·</span>471 字<span class="dot">·</span>1 分钟
+      发布于2017-04-05<span class="dot">·</span>更新于 2026-12-14<span class="dot">·</span>471 字<span class="dot">·</span>1 分钟
     </div>
 
     <div class="prose">

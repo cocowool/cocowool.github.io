@@ -8,7 +8,7 @@
 
 <title>Taints 与 Tolerations · 大江小浪</title>
 <meta name="description" content="Taints 描述节点拒绝一个或一组Pods的策略。其实现原理为首先通过 kubectl taint 命令为Node定义一些瑕疵，然后在Pod的描述文件中指定它的容忍度，即不能够容忍哪些瑕疵，这样在调度的时候Pod将不会被调度到哪些有瑕疵的Node上。">
-
+<meta name="keywords" content="kubernetes,k8s,taints,tolerations,节点亲和,节点反亲和">
 <link rel="canonical" href="http://www.popsite.cn/2018/10/09/20181009-taints-and-tolerations/">
 
 <!-- 站点信息 -->
@@ -85,7 +85,7 @@
     <h1>Taints 与 Tolerations</h1>
 
     <div class="post-meta">
-      发布于2018-10-09<span class="dot">·</span>更新于 2026-12-09<span class="dot">·</span>1080 字<span class="dot">·</span>3 分钟
+      发布于2018-10-09<span class="dot">·</span>更新于 2026-12-14<span class="dot">·</span>1080 字<span class="dot">·</span>3 分钟
     </div>
 
     <div class="prose">
