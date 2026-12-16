@@ -38,8 +38,4 @@ tag:
 
 * [yichen的信安知识库](https://www.yuque.com/hxfqg9)
 * [轰隆隆小站](https://www.honglonglong.com/)
-
-
-## 过期的友链
-* [～～Python爬虫与数据挖掘～～]()
-* [～～copyfuture～～]()
+* [博客大联盟](https://bo.ke/)
