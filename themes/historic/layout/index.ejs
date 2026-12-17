@@ -1,25 +1,25 @@
-<% if (is_home()) { %>
+<%_ if (is_home()) { _%>
 
   <%# ------------------------------ 首页：文章流 + 个人信息侧栏 ------------- %>
   <div class="home-layout<%= theme.sidebar.enable ? '' : ' home-layout--single' %>">
     <main class="home-main">
       <div class="card-list">
-        <% page.posts.each(function (post, i) { %>
+        <%_ page.posts.each(function (post, i) { _%>
           <%- partial('_partial/post-card', { post: post }) %>
-          <% if (i === 1) { %>
+          <%_ if (i === 1) { _%>
             <%- ad_slot('list_feed', 'wide') %>
-          <% } %>
-        <% }); %>
+          <%_ } _%>
+        <%_ }); _%>
       </div>
       <%- partial('_partial/pager') %>
     </main>
     <%- partial('_partial/side') %>
   </div>
 
-<% } else { %>
+<%_ } else { _%>
 
   <%# ------------------------------- 归档 / 分类 / 标签 -------------------------- %>
-  <%
+  <%_
     var heroTitle, heroKind;
     if (is_category()) { heroTitle = page.category; heroKind = '分类'; }
     else if (is_tag()) { heroTitle = '#' + page.tag; heroKind = '标签'; }
@@ -27,7 +27,7 @@
 
     var useYearGroup = is_archive() || is_category() || is_tag();
     var groups = useYearGroup ? group_by_year(page.posts) : null;
-  %>
+  _%>
 
   <section class="page-hero">
     <div class="wrap">
@@ -40,8 +40,8 @@
   </section>
 
   <div class="wrap">
-    <% if (groups) { %>
-      <% groups.forEach(function (g) { %>
+    <%_ if (groups) { _%>
+      <%_ groups.forEach(function (g) { _%>
         <div class="year-block">
           <div class="year-head">
             <span class="year-num"><%= g.year %></span>
@@ -49,24 +49,24 @@
             <span class="section-rule"></span>
           </div>
           <ul class="entry-list">
-            <% g.posts.forEach(function (post) { %>
+            <%_ g.posts.forEach(function (post) { _%>
               <%- partial('_partial/entry', { post: post }) %>
-            <% }); %>
+            <%_ }); _%>
           </ul>
         </div>
-      <% }); %>
-    <% } else { %>
+      <%_ }); _%>
+    <%_ } else { _%>
       <div class="year-block">
         <ul class="entry-list">
-          <% page.posts.each(function (post) { %>
+          <%_ page.posts.each(function (post) { _%>
             <%- partial('_partial/entry', { post: post }) %>
-          <% }); %>
+          <%_ }); _%>
         </ul>
       </div>
-    <% } %>
+    <%_ } _%>
 
     <%- ad_slot('list_feed', 'inline') %>
     <%- partial('_partial/pager') %>
   </div>
 
-<% } %>
+<%_ } _%>

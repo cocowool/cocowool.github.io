@@ -1,4 +1,4 @@
-<%
+<%_
   var cat = post_category(page);
   var po = theme.post || {};
 
@@ -21,15 +21,15 @@
   }
   metas.push(word_count(page.content));
   metas.push(reading_time(page.content));
-%>
+_%>
 <div class="post-wrap<%= tocHtml ? '' : ' post-wrap--single' %>">
 
   <article class="post">
     <div class="crumb">
       <a href="<%- url_for('/') %>">首页</a>
-      <% if (cat) { %>
+      <%_ if (cat) { _%>
         <span>/</span> <a href="<%- url_for(cat.path) %>"><%= cat.name %></a>
-      <% } %>
+      <%_ } _%>
     </div>
 
     <h1><%= page.title %></h1>
@@ -44,37 +44,37 @@
 
     <%- ad_slot('article_bottom', 'inline') %>
 
-    <% if (page.tags && page.tags.length) { %>
+    <%_ if (page.tags && page.tags.length) { _%>
       <div class="post-tags">
-        <% page.tags.each(function (t) { %>
+        <%_ page.tags.each(function (t) { _%>
           <a href="<%- url_for(t.path) %>"><%= t.name %></a>
-        <% }); %>
+        <%_ }); _%>
       </div>
-    <% } %>
+    <%_ } _%>
 
-    <% if (po.copyright) { %>
+    <%_ if (po.copyright) { _%>
       <div class="post-copyright">
         <b>版权声明</b>
         <span><%= po.copyright_text %></span>
       </div>
-    <% } %>
+    <%_ } _%>
 
-    <% if (page.prev || page.next) { %>
+    <%_ if (page.prev || page.next) { _%>
       <nav class="post-nav">
-        <% if (page.prev) { %>
+        <%_ if (page.prev) { _%>
           <a class="post-nav-item post-nav-prev" href="<%- url_for(page.prev.path) %>">
             <em>上一篇</em>
             <b><%= page.prev.title %></b>
           </a>
         <% } else { %><span class="post-nav-item is-empty"></span><% } %>
-        <% if (page.next) { %>
+        <%_ if (page.next) { _%>
           <a class="post-nav-item post-nav-next" href="<%- url_for(page.next.path) %>">
             <em>下一篇</em>
             <b><%= page.next.title %></b>
           </a>
         <% } else { %><span class="post-nav-item is-empty"></span><% } %>
       </nav>
-    <% } %>
+    <%_ } _%>
   </article>
 
   <%- partial('_partial/toc', { tocHtml: tocHtml }) %>

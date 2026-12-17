@@ -1,4 +1,4 @@
-<%
+<%_
   /* ==================================================================
      独立博客页 —— 站点列表
 
@@ -65,23 +65,23 @@
   });
 
   var latestFeed = Array.isArray(site.data.latest_posts_cn) ? site.data.latest_posts_cn : [];
-%>
+_%>
 <div class="blogs-layout">
 
   <main class="blogs-main">
 
     <header class="blogs-hero">
       <h1><%= page.title || '独立博客' %></h1>
-      <% if (total) { %>
+      <%_ if (total) { _%>
         <p>收录 <%= total %> 个中文独立博客<% if (recentN) { %>，近 <%= RECENT_DAYS %> 天收录 <%= recentN %> 个<% } %></p>
-      <% } %>
+      <%_ } _%>
     </header>
 
-    <% if (page.content) { %>
+    <%_ if (page.content) { _%>
       <div class="blogs-intro"><%- page.content %></div>
-    <% } %>
+    <%_ } _%>
 
-    <% if (!total) { %>
+    <%_ if (!total) { _%>
 
       <div class="blogs-empty">
         <p>还没有读到博客清单数据。</p>
@@ -98,7 +98,7 @@
         <p>字段都可选，只有 <code>name</code> 和 <code>url</code> 必须。也可以继续用老写法 <code>source/_data/links.yml</code>。</p>
       </div>
 
-    <% } else { %>
+    <%_ } else { _%>
 
       <%# ---------------------------------------------------- 统计 --- %>
       <%# 列数由 CSS 的 grid-auto-flow: column 自适应，增减格子不用改样式 %>
@@ -111,12 +111,12 @@
           <b><%= rssN %></b>
           <span>提供 RSS</span>
         </div>
-        <% if (recentN) { %>
+        <%_ if (recentN) { _%>
           <div class="blog-stat">
             <b><%= recentN %></b>
             <span>近期收录</span>
           </div>
-        <% } %>
+        <%_ } _%>
       </div>
 
       <%# ------------------------------------------------ 工具条 --- %>
@@ -132,12 +132,12 @@
         <%# 筛选项和统计条一一对应：列表里能看见的属性才配当筛选条件 %>
         <div class="blog-filters" id="blog-filters">
           <button type="button" class="is-on" data-f="all">全部 <em><%= total %></em></button>
-          <% if (rssN > 0) { %>
+          <%_ if (rssN > 0) { _%>
             <button type="button" data-f="rss">有订阅 <em><%= rssN %></em></button>
-          <% } %>
-          <% if (recentN > 0) { %>
+          <%_ } _%>
+          <%_ if (recentN > 0) { _%>
             <button type="button" data-f="recent">近期收录 <em><%= recentN %></em></button>
-          <% } %>
+          <%_ } _%>
         </div>
       </div>
 
@@ -150,14 +150,14 @@
         </div>
 
         <ul class="blog-list" id="blog-list">
-          <% items.forEach(function (it) { %>
+          <%_ items.forEach(function (it) { _%>
             <li class="blog-row"
                 data-rss="<%= it.rss ? 1 : 0 %>"
                 data-recent="<%= isRecent(it.date) ? 1 : 0 %>"
                 data-k="<%= (it.name + ' ' + it.desc).toLowerCase() %>">
               <div class="blog-name">
                 <a href="<%- url_for(it.url) %>" target="_blank" rel="noopener"><%= it.name %></a>
-                <% if (it.rss) { %>
+                <%_ if (it.rss) { _%>
                   <a class="blog-rss" href="<%- url_for(it.rss) %>" target="_blank" rel="noopener" title="订阅 RSS" aria-label="订阅 RSS">
                     <svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true">
                       <path d="M5 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z" fill="currentColor"/>
@@ -165,7 +165,7 @@
                       <path d="M4 5a15 15 0 0 1 15 15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
                     </svg>
                   </a>
-                <% } %>
+                <%_ } _%>
               </div>
 
               <%# 没写简介的站留空会像坏了，回落到域名 %>
@@ -176,14 +176,14 @@
                 <% if (isRecent(it.date)) { %><span class="blog-new">NEW</span><% } %>
               </div>
             </li>
-          <% }); %>
+          <%_ }); _%>
         </ul>
 
         <p class="blog-none" id="blog-none" hidden>没有匹配的站点。</p>
       </div>
 
       <%# ------------------------------------------ 他们的新文章 --- %>
-      <% if (latestFeed.length) { %>
+      <%_ if (latestFeed.length) { _%>
         <section class="blog-feed">
           <div class="section-head">
             <span class="section-title">他们的最新文章</span>
@@ -191,8 +191,8 @@
           </div>
 
           <ul class="blog-feed-list">
-            <% latestFeed.forEach(function (p) { %>
-              <% if (!p) return; %>
+            <%_ latestFeed.forEach(function (p) { _%>
+              <%_ if (!p) return; _%>
               <li>
                 <a class="feed-title" href="<%- url_for(p.link || p.blog_url) %>" target="_blank" rel="noopener"><%= p.title %></a>
                 <span class="feed-meta">
@@ -200,12 +200,12 @@
                   <% if (p.pub_date && p.pub_date !== '未知时间') { %> · <%= p.pub_date %><% } %>
                 </span>
               </li>
-            <% }); %>
+            <%_ }); _%>
           </ul>
         </section>
-      <% } %>
+      <%_ } _%>
 
-    <% } %>
+    <%_ } _%>
 
   </main>
 

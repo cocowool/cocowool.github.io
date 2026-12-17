@@ -1,22 +1,22 @@
-<%
+<%_
   var ads = theme.adsense || {};
   if (ads.client) {
-%>
+_%>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=<%= ads.client %>" crossorigin="anonymous"></script>
-<% if (ads.auto_ads) { %>
+<%_ if (ads.auto_ads) { _%>
 <script>
   (adsbygoogle = window.adsbygoogle || []).push({
     google_ad_client: "<%= ads.client %>",
     enable_page_level_ads: true
   });
 </script>
-<% } %>
-<% } %>
+<%_ } _%>
+<%_ } _%>
 
-<%
+<%_
   var baiduStats = theme.baidu_tools.baidu_stats || {};
   if (baiduStats && baiduStats.enable && baiduStats.code) {
-%>
+_%>
 <script>
 var _hmt = _hmt || [];
 (function() {
@@ -26,6 +26,6 @@ var _hmt = _hmt || [];
   s.parentNode.insertBefore(hm, s);
 })();
 </script>
-<% } %>
+<%_ } _%>
 
 <script src="<%- url_for('/js/main.js') %>" defer></script>

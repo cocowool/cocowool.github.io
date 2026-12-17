@@ -1,4 +1,4 @@
-<%
+<%_
   var sb = theme.sidebar || {};
   var siteName = theme.author.name || config.title;
   var social = theme.social || {};
@@ -17,68 +17,67 @@
   //   没头像（assets.avatar: none）→ 二维码顶上来替掉头像的位置，
   //             此时下面不再重复放一次，避免两张同样的码。
   var qrOnTop = !avatar && wechat.enable && qrcode;
-%>
-<% if (sb.enable) { %>
+_%>
+<%_ if (sb.enable) { _%>
 <aside class="home-side<%= sb.sticky ? ' is-sticky' : '' %>">
 
-  <% if (sb.info_card) { %>
+  <%_ if (sb.info_card) { _%>
   <div class="side-card">
-    <% if (avatar) { %>
+    <%_ if (avatar) { _%>
       <img class="avatar" src="<%- avatar %>" alt="<%= siteName %>">
-    <% } else if (qrOnTop) { %>
+    <%_ } else if (qrOnTop) { _%>
       <div class="qr qr--head"><img src="<%- qrcode %>" alt="<%= wechat.label || siteName %>"></div>
-    <% } else { %>
+    <%_ } else { _%>
       <div class="avatar"><%= siteName.substring(0, 2) %></div>
-    <% } %>
+    <%_ } _%>
 
     <div class="side-name"><%= siteName %></div>
 
-    <% if (theme.author.bio) { %>
+    <%_ if (theme.author.bio) { _%>
       <div class="side-desc"><%= theme.author.bio %><% if (theme.author.bio_more) { %><br><%= theme.author.bio_more %><% } %></div>
-    <% } %>
+    <%_ } _%>
 
-    <% if (qrOnTop) { %>
+    <%_ if (qrOnTop) { _%>
       <div class="side-divider side-divider--gap"></div>
-    <% } %>
+    <%_ } _%>
 
-
-    <% if (wechat.enable && qrcode && !qrOnTop) { %>
+    <%_ if (wechat.enable && qrcode && !qrOnTop) { _%>
       <div class="side-divider"></div>
       <% if (showLabel) { %><div class="side-label"><%= wechat.label %></div><% } %>
       <div class="qr"><img src="<%- qrcode %>" alt="<%= wechat.label || siteName %>"></div>
       <% if (showTip) { %><div class="qr-tip"><%= wechat.tip %></div><% } %>
-    <% } %>
+    <%_ } _%>
 
-    <%
+    <%_
       var socialKeys = Object.keys(social).filter(function (k) { return social[k]; });
       if (socialKeys.length) {
-    %>
+    _%>
     <div class="social">
-      <% socialKeys.forEach(function (k) { %>
+      <%_ socialKeys.forEach(function (k) { _%>
         <a href="<%- url_for(social[k]) %>" target="_blank" rel="noopener"><%= k %></a>
-      <% }); %>
+      <%_ }); _%>
     </div>
-    <% } %>
+    <%_ } _%>
   </div>
-  <% } %>
+  <%_ } _%>
 
   <%- ad_slot('sidebar', 'side') %>
 
-  <% if (sb.shortcut_card && (sb.shortcuts || []).length) { %>
+  <%_ if (sb.shortcut_card && (sb.shortcuts || []).length) { _%>
   <div class="side-card side-card--links">
     <ul class="side-links">
-      <% sb.shortcuts.forEach(function (item) { %>
+      <%_ sb.shortcuts.forEach(function (item) { _%>
         <li>
           <a href="<%- url_for(item.url) %>">
             <%= item.name %>
-            <% var c = sidebar_count(item.count); %>
+            <%_ var c = sidebar_count(item.count); _%>
             <% if (c !== '') { %><span><%= c %></span><% } %>
           </a>
         </li>
-      <% }); %>
+      <%_ }); _%>
     </ul>
   </div>
-  <% } %>
+  <%_ } _%>
 
 </aside>
-<% } %>
+<%_ } _%>

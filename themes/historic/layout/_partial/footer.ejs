@@ -1,19 +1,19 @@
-<%
+<%_
   var siteName = theme.author.name || config.title;
   var since = theme.footer.since || new Date().getFullYear();
   var now = new Date().getFullYear();
   var years = since && since < now ? since + '–' + now : now;
-%>
+_%>
 <footer class="site-footer">
   <div class="wrap">
     <span class="copyright">
       © <%= years %> <%= siteName %>
-      <% if (theme.footer.powered) { %>
+      <%_ if (theme.footer.powered) { _%>
         · 由 <a href="https://hexo.io" target="_blank" rel="noopener">Hexo</a> 驱动，主题 Historical
-      <% } %>
+      <%_ } _%>
     </span>
     <span class="footer-extra">
-      <%
+      <%_
         // 页脚小链接支持两种写法：
         //   新：footer.links 是数组，每项 { name, url }
         //   旧：footer.extra + footer.extra_url（一个链接，文案当标题用）
@@ -24,10 +24,10 @@
         if (!fLinks.length && theme.footer && theme.footer.extra) {
           fLinks = [{ name: theme.footer.extra, url: theme.footer.extra_url || '/' }];
         }
-      %>
-      <% fLinks.forEach(function (l) { %>
+      _%>
+      <%_ fLinks.forEach(function (l) { _%>
         <a href="<%- url_for(l.url) %>"><%= l.name %></a>
-      <% }); %>
+      <%_ }); _%>
       <a href="<%- url_for('/') %>">回到首页</a>
     </span>
   </div>

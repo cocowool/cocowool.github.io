@@ -1,4 +1,4 @@
-<%
+<%_
   var siteName = theme.author.name || config.title;
   var pageTitle = page.title
     ? page.title + ' · ' + siteName
@@ -34,7 +34,7 @@
   var favicon = theme_asset('favicon');
   var touchIcon = theme_asset('avatar');
   var ogImage = theme_asset('og_image');
-%>
+_%>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#FBF8F1">
@@ -43,7 +43,7 @@
 <% if (desc) { %><meta name="description" content="<%= desc %>"><% } %>
 <% if (kw) { %><meta name="keywords" content="<%= kw %>"><% } %>
 <% customMeta.forEach(function (m) { %><meta <%- m.attr %>="<%= m.tag %>" content="<%= m.value %>">
-<% }); %>
+<%_ }); _%>
 <link rel="canonical" href="<%- page.permalink || config.url %>">
 
 <!-- 站点信息 -->
@@ -58,7 +58,7 @@
 <% if (touchIcon) { %><link rel="apple-touch-icon" href="<%- touchIcon %>"><% } %>
 <link rel="alternate" type="application/atom+xml" title="<%= siteName %>" href="<%- url_for('/atom.xml') %>">
 
-<%
+<%_
   // 标题 Web 字体：地址写在 _config.yml 的 font.display_webfont（可以是数组）。
   // 留空就完全用访客系统自带字体，一个额外请求都不发。
   var wf = [].concat((theme.font && theme.font.display_webfont) || []).filter(function (u) { return u; });
@@ -67,14 +67,14 @@
     var m = /^(https?:\/\/[^\/]+)/.exec(u);
     if (m) wfOrigins[m[1]] = 1;
   });
-%>
-<% if (wf.length) { %>
+_%>
+<%_ if (wf.length) { _%>
 <!-- 标题字体。霞鹜文楷按 unicode-range 切成近百个分片，浏览器只下载页面真正用到的字，首屏通常 100~300KB -->
 <% Object.keys(wfOrigins).forEach(function (o) { %><link rel="preconnect" href="<%= o %>" crossorigin>
-<% }); %>
+<%_ }); _%>
 <% wf.forEach(function (u) { %><link rel="stylesheet" href="<%= u %>">
-<% }); %>
-<% } %>
+<%_ }); _%>
+<%_ } _%>
 
 <!-- 样式：source/css/main.scss 编译产物，全站只需加载这一个 -->
 <link rel="stylesheet" href="<%- url_for('/css/main.css') %>">

@@ -1,10 +1,10 @@
-<%
+<%_
   var menu = theme.menu || {};
   var siteName = theme.author.name || config.title;
-%>
-<% if (is_post() && theme.post.reading_progress) { %>
+_%>
+<%_ if (is_post() && theme.post.reading_progress) { _%>
 <div class="reading-progress" id="reading-progress"></div>
-<% } %>
+<%_ } _%>
 
 <header class="site-header" id="site-header">
   <div class="wrap">
@@ -17,10 +17,10 @@
     </button>
 
     <nav class="nav" id="site-nav">
-      <% Object.keys(menu).forEach(function (name) { %>
-        <% if (!menu[name]) return; %>
+      <%_ Object.keys(menu).forEach(function (name) { _%>
+        <%_ if (!menu[name]) return; _%>
         <a href="<%- url_for(menu[name]) %>"<%= is_current(menu[name]) ? ' class="is-active"' : '' %>><%= name %></a>
-      <% }); %>
+      <%_ }); _%>
     </nav>
   </div>
 </header>
