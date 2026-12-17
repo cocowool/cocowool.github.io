@@ -10,7 +10,7 @@
   <rights>All rights reserved 2026, cocowool</rights>
   <subtitle>A full-stack dreamer!</subtitle>
   <title>大江小浪</title>
-  <updated>2026-12-16T00:52:28.987Z</updated>
+  <updated>2026-12-17T00:33:34.980Z</updated>
   <entry>
     <author>
       <name>cocowool</name>
@@ -21,7 +21,7 @@
     <published>2026-12-16T00:30:00.000Z</published>
     <summary>莱斯利·兰伯特（Leslie Lamport，1941年2月7日 - ），美国计算机科学家，2013年图灵奖得主，以表彰其对分布式和并发系统理论与实践的基础性贡献，发明了因果关系与逻辑时钟、安全性与活性、复制状态机和顺序一致性等概念，他也是 LaTeX 排版系统的创始人。</summary>
     <title>莱斯利·兰伯特</title>
-    <updated>2026-12-16T00:52:28.987Z</updated>
+    <updated>2026-12-17T00:33:34.980Z</updated>
   </entry>
   <entry>
     <author>
@@ -33,7 +33,7 @@
     <published>2026-12-14T10:29:28.000Z</published>
     <summary>给自己一些选择的自由，给自己留一点空间，有的周末，待在家里也很好。</summary>
     <title>年底的聚会</title>
-    <updated>2026-12-16T00:52:28.987Z</updated>
+    <updated>2026-12-17T00:33:34.980Z</updated>
   </entry>
   <entry>
     <author>
@@ -44,7 +44,7 @@
     <published>2026-12-08T00:45:58.000Z</published>
     <summary>这个周末，北京下了一场大雪，这是今年入冬以来的第一场雪，没想到第一场就是一个酣畅淋漓的大雪。从中午到第二天早上，纷纷扬扬，白色把整个城市包裹的妖娆美丽。</summary>
     <title>北京下雪了</title>
-    <updated>2026-12-16T00:52:28.986Z</updated>
+    <updated>2026-12-17T00:33:34.979Z</updated>
   </entry>
   <entry>
     <author>
@@ -56,7 +56,7 @@
     <published>2026-11-30T06:47:31.000Z</published>
     <summary>在我的 Monterey系统上，从 Homebrew 切换到 MacPorts 解决了我安装软件慢或者失败的问题，同时也带来了一些历史软件失效的问题。</summary>
     <title>更换 Homebrew 带来的问题处理</title>
-    <updated>2026-12-16T00:52:28.985Z</updated>
+    <updated>2026-12-17T00:33:34.978Z</updated>
   </entry>
   <entry>
     <author>
@@ -68,7 +68,7 @@
     <published>2026-11-25T07:53:05.000Z</published>
     <summary>Homebrew 虽然方便，但是对旧版的 macOS 支持体验不佳，根据建议将包管理工具切换到了 MacPorts，迎来了一个新的体验。</summary>
     <title>Homebrew切换为MacPorts</title>
-    <updated>2026-12-16T00:52:28.982Z</updated>
+    <updated>2026-12-17T00:33:34.976Z</updated>
   </entry>
   <entry>
     <author>
@@ -80,7 +80,7 @@
     <published>2026-11-23T02:15:07.000Z</published>
     <summary>希尔维奥·米卡利（1954年10月13日 - ），计算机科学家，为密码学科奠定了复杂性理论基础，并在此过程中开创了高效验证复杂性理论数学证明的新方法，获得2012年图灵奖。</summary>
     <title>希尔维奥·米卡利</title>
-    <updated>2026-12-16T00:52:28.982Z</updated>
+    <updated>2026-12-17T00:33:34.976Z</updated>
   </entry>
   <entry>
     <author>
@@ -92,7 +92,7 @@
     <published>2026-11-19T10:49:55.000Z</published>
     <summary>运维是伴随着信息化发展起来的一项职业，既然能职业化，那配套服务职业工作内容的信息化系统/工具也油然而生，做运维工作离不开一些趁手的运维平台或者运维工具。</summary>
     <title>金融数据中心运维平台建设的思考</title>
-    <updated>2026-12-16T00:52:28.982Z</updated>
+    <updated>2026-12-17T00:33:34.975Z</updated>
   </entry>
   <entry>
     <author>
@@ -104,7 +104,7 @@
     <published>2026-11-18T06:05:38.000Z</published>
     <summary>莎菲·戈德瓦塞尔（Shafi Goldwasser，1959年11月14日 - ），计算机科学家，致力于密码学、计算数论、复杂性理论、分布式容错计算、概率证明系统等研究，2012年与 Silvio Micali 共同获得图灵奖。</summary>
     <title>莎菲·戈德瓦塞尔</title>
-    <updated>2026-12-16T00:52:28.981Z</updated>
+    <updated>2026-12-17T00:33:34.975Z</updated>
   </entry>
   <entry>
     <author>
@@ -116,7 +116,7 @@
     <published>2026-11-10T11:08:28.000Z</published>
     <summary>莱斯利·瓦利安特（Leslie Gabriel Valiant，1949年3月28日 - ），计算机科学家，2010年图灵奖得主。他设计了可能近似正确「PAC」模型，为人工智能进步提供了理论基础，在改进机器学习方面取得重要成绩，开创了机器学习和通信的新时代。</summary>
     <title>莱斯利·瓦利安特</title>
-    <updated>2026-12-16T00:52:28.981Z</updated>
+    <updated>2026-12-17T00:33:34.975Z</updated>
   </entry>
   <entry>
     <author>
@@ -127,7 +127,7 @@
     <published>2026-11-06T02:06:15.000Z</published>
     <summary>本文分享了将博客迁移至 GitHub Pages 后，利用 Workbuddy 和 HY4 AI 模型辅助设计与开发全新 Hexo 主题的完整实战过程。详细记录了从 AI 界面设计、素材生成，到安全隔离的代码开发与合并脚本交付的全流程，并探讨了 AI 赋能开发的同时，人工检验核查在生产环境中的不可替代性。</summary>
     <title>Workbuddy快速完成Hexo主题开发</title>
-    <updated>2026-12-16T00:52:28.977Z</updated>
+    <updated>2026-12-17T00:33:34.971Z</updated>
   </entry>
   <entry>
     <author>
@@ -138,7 +138,7 @@
     <published>2026-11-04T10:41:06.000Z</published>
     <summary>结合首届 CCF TPCTF 2026 Agent 赛道热点，实测豆包、WorkBuddy、Trae 等 AI 产品的免费额度限制与协作局限性。透过“利用 AI 免费额度非法获利”新闻与双十一 Token 促销现象，探讨“免费的最贵”这一算力狂欢下的真实困境与付费思考。</summary>
     <title>AI Vibe coding，免费的就是最贵的</title>
-    <updated>2026-12-16T00:52:28.973Z</updated>
+    <updated>2026-12-17T00:33:34.968Z</updated>
   </entry>
   <entry>
     <author>
@@ -150,7 +150,7 @@
     <published>2026-11-03T00:05:09.000Z</published>
     <summary>记录一次崴脚受伤诊治过程，有一点腓骨远端撕脱骨折，增加对这方面的了解，积极康复。</summary>
     <title>脚踝受伤诊断与恢复记录</title>
-    <updated>2026-12-16T00:52:28.971Z</updated>
+    <updated>2026-12-17T00:33:34.966Z</updated>
   </entry>
   <entry>
     <author>
@@ -161,7 +161,7 @@
     <published>2026-11-01T03:54:06.000Z</published>
     <summary>又菜又爱，这是参加完单位举办的2026年安全攻防比赛之后的感受。</summary>
     <title>又菜又爱-2026年CTF参赛感受</title>
-    <updated>2026-12-16T00:52:28.971Z</updated>
+    <updated>2026-12-17T00:33:34.966Z</updated>
   </entry>
   <entry>
     <author>
@@ -173,7 +173,7 @@
     <published>2026-10-30T08:33:47.000Z</published>
     <summary>查尔斯·萨克尔（Charles Thacker，1943年2月26日 - 2017年6月12日），美国计算机科学家，开创性地设计和实现了第一台现代个人计算机 「Xerox PARC 的 Alto 电脑」，2009年图灵奖得主。</summary>
     <title>查尔斯·萨克尔</title>
-    <updated>2026-12-16T00:52:28.969Z</updated>
+    <updated>2026-12-17T00:33:34.965Z</updated>
   </entry>
   <entry>
     <author>
@@ -185,7 +185,7 @@
     <published>2026-10-27T08:42:33.000Z</published>
     <summary>2026年10月25日，我参加并完成了第11次正式马拉松比赛，也是我第7次完成全程马拉松。比赛成绩，枪声成绩：3:29:35，净成绩：3:29:27。达成了330的成绩，实现了今年的目标。</summary>
     <title>昌平马拉松PB了</title>
-    <updated>2026-12-16T00:52:28.957Z</updated>
+    <updated>2026-12-17T00:33:34.954Z</updated>
   </entry>
   <entry>
     <author>
@@ -197,7 +197,7 @@
     <published>2026-10-22T08:01:50.000Z</published>
     <summary>芭芭拉·利斯科夫（Barbara Liskov，1939年11月7日 - ），美国计算机科学家，2008年图灵奖得主以表彰其对编程语言和系统设计的实践与理论基础的贡献，特别是与数据抽象、容错和分布式计算相关的领域。</summary>
     <title>芭芭拉·利斯科夫</title>
-    <updated>2026-12-16T00:52:28.957Z</updated>
+    <updated>2026-12-17T00:33:34.954Z</updated>
   </entry>
   <entry>
     <author>
@@ -209,7 +209,7 @@
     <published>2026-10-13T08:21:58.000Z</published>
     <summary>艾伦·爱默生（Allen emerson，1954年6月2日 - 2024年10月16日），美国计算机科学家，将模型检查开发为一种高效的验证技术，广泛应用于硬件和软件行业，获得2007年图灵奖。</summary>
     <title>艾伦·爱默生</title>
-    <updated>2026-12-16T00:52:28.957Z</updated>
+    <updated>2026-12-17T00:33:34.954Z</updated>
   </entry>
   <entry>
     <author>
@@ -221,7 +221,7 @@
     <published>2026-10-12T11:04:50.000Z</published>
     <summary>约瑟夫·希发基思（Joseph Sifakis，1946年12月26日 - ），一位出生于希腊的法国计算机科学家，与 爱德蒙·克拉克 和 E. Allen Emerson 共同获得2007年图灵奖，以表彰他们在将模型检查发展为一种高效验证技术，并被硬件和软件行业广泛采用方面所做的工作。</summary>
     <title>约瑟夫·希发基思</title>
-    <updated>2026-12-16T00:52:28.957Z</updated>
+    <updated>2026-12-17T00:33:34.954Z</updated>
   </entry>
   <entry>
     <author>
@@ -232,7 +232,7 @@
     <published>2026-09-17T06:32:10.000Z</published>
     <summary>讨论人类记忆的运作方式，感叹记忆能力的差异，分析提高的可行性。</summary>
     <title>记忆？记性？</title>
-    <updated>2026-12-16T00:52:28.956Z</updated>
+    <updated>2026-12-17T00:33:34.953Z</updated>
   </entry>
   <entry>
     <author>
@@ -244,7 +244,7 @@
     <published>2026-09-02T02:51:00.000Z</published>
     <summary>爱德蒙·克拉克（Edmund Melson Clarke，1945年7月27日 - 2020年12月22日），美国计算机科学家，致力于研究硬件和软件模型的验证，2007年图灵奖得主之一。</summary>
     <title>爱德蒙·克拉克</title>
-    <updated>2026-12-16T00:52:28.955Z</updated>
+    <updated>2026-12-17T00:33:34.952Z</updated>
   </entry>
   <entry>
     <author>
@@ -256,7 +256,7 @@
     <published>2026-08-25T00:30:43.000Z</published>
     <summary>法兰西斯·艾伦（Frances Elizabeth Allen，1932年8月4日 - 2020年8月4日），美国计算机科学家，因其在优化编译器技术理论与实践方面的开创性贡献，获得2006年图灵奖，是图灵奖的第一位女性得主。</summary>
     <title>法兰西斯·艾伦</title>
-    <updated>2026-12-16T00:52:28.955Z</updated>
+    <updated>2026-12-17T00:33:34.952Z</updated>
   </entry>
   <entry>
     <author>
@@ -268,7 +268,7 @@
     <published>2026-08-12T00:39:59.000Z</published>
     <summary>彼得·诺尔（Peter Naur，1928年10月25日 - 2016年1月3日），丹麦天文学家和计算机科学家，致力于计算机领域编程语言的研究，参与了编程语言 ALGOL 的开发，因其在编程语言设计以及Algol 60定义、编译器设计以及计算机编程艺术与实践方面的基础性贡献，获得2005年图灵奖。</summary>
     <title>彼得·诺尔</title>
-    <updated>2026-12-16T00:52:28.955Z</updated>
+    <updated>2026-12-17T00:33:34.952Z</updated>
   </entry>
   <entry>
     <author>
@@ -279,7 +279,7 @@
     <published>2026-08-07T00:54:00.000Z</published>
     <summary>记录了在运维工具实践中观察到的部门墙现象，以及自己的一点碎碎念。</summary>
     <title>架构优先还是安全稳定优先</title>
-    <updated>2026-12-16T00:52:28.954Z</updated>
+    <updated>2026-12-17T00:33:34.952Z</updated>
   </entry>
   <entry>
     <author>
@@ -290,7 +290,7 @@
     <published>2026-06-16T00:32:17.000Z</published>
     <summary>记录一下折腾博客升级，以及实现部分博客内容自动更新的过程。支持Githubpage自动部署。</summary>
     <title>升级到 Hexo 8</title>
-    <updated>2026-12-16T00:52:28.953Z</updated>
+    <updated>2026-12-17T00:33:34.951Z</updated>
   </entry>
   <entry>
     <author>
@@ -302,7 +302,7 @@
     <published>2026-06-15T03:09:11.000Z</published>
     <summary>温顿·瑟夫（Vinton G. Cerf，1943年6月23日 - ），美国计算机科学家，因其与罗伯特·卡恩在「互联网络领域的开创性工作，包括设计和实现互联网基本通信协议TCP/IP，以及在网络领域展现的卓越领导力」，两人共同获得2004年图灵奖，两人被公认为是互联网之父。</summary>
     <title>温顿·瑟夫</title>
-    <updated>2026-12-16T00:52:28.953Z</updated>
+    <updated>2026-12-17T00:33:34.950Z</updated>
   </entry>
   <entry>
     <author>
@@ -313,7 +313,7 @@
     <published>2026-06-03T02:34:07.000Z</published>
     <summary>popsite.cn 目标收集坚持独立写作、持续更新的博客，这是一个「独立博客发现计划」，将持续运营。</summary>
     <title>我建了个网站，专门收录那些独立博客</title>
-    <updated>2026-12-16T00:52:28.953Z</updated>
+    <updated>2026-12-17T00:33:34.950Z</updated>
   </entry>
   <entry>
     <author>
@@ -325,7 +325,7 @@
     <published>2026-05-26T05:53:56.000Z</published>
     <summary>罗伯特·卡恩（Robert E. Kahn，1938年2月23日 -  ），一位美国电气工程师，因其和瑟夫共同领导了传输控制协议和互联网协议（TCP/IP）的设计与实现，这是现在互联网的基石。2004年获得图灵奖，以表彰他们在互联网通信领域的开创性工作，以及在网络领域的激励性领导力。</summary>
     <title>罗伯特·卡恩</title>
-    <updated>2026-12-16T00:52:28.953Z</updated>
+    <updated>2026-12-17T00:33:34.950Z</updated>
   </entry>
   <entry>
     <author>
@@ -336,7 +336,7 @@
     <published>2026-05-25T07:23:05.000Z</published>
     <summary>记录一次 Vibe Coding 使用记录与经验，之前主要是通过Web页面对话获取相关建议，利用 Vibe Coding 这种方式，编码效率提高不少，同时也存在一些问题，整理了一些待优化建议。</summary>
     <title>一次 Vibe Coding 的体验记录</title>
-    <updated>2026-12-16T00:52:28.943Z</updated>
+    <updated>2026-12-17T00:33:34.942Z</updated>
   </entry>
   <entry>
     <author>
@@ -348,7 +348,7 @@
     <published>2026-05-06T00:27:05.000Z</published>
     <summary>伦纳德·阿德曼介绍。</summary>
     <title>伦纳德·阿德曼</title>
-    <updated>2026-12-16T00:52:28.943Z</updated>
+    <updated>2026-12-17T00:33:34.942Z</updated>
   </entry>
   <entry>
     <author>
@@ -359,6 +359,6 @@
     <published>2026-04-30T08:11:12.000Z</published>
     <summary>随着新浪云的正式关闭，我计划关闭自己的个人静态站点，专注于在公众号、小红书等热门平台发表文章。</summary>
     <title>准备关闭个人站点了</title>
-    <updated>2026-12-16T00:52:28.942Z</updated>
+    <updated>2026-12-17T00:33:34.941Z</updated>
   </entry>
 </feed>
