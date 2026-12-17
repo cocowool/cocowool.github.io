@@ -1,8 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-  
-<meta charset="utf-8">
+  <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#FBF8F1">
 
@@ -10,7 +9,6 @@
 <meta name="description" content="世事如潮人如水，一入江湖几时回">
 <meta name="keywords" content="大江小浪,运维,开发,Vibe Coding,生活,马拉松">
 <meta name="indi-site-verification" content="a2c5c1fe0ad56b109aa932164af070d6">
-
 <link rel="canonical" href="http://www.popsite.cn">
 
 <!-- 站点信息 -->
@@ -25,15 +23,10 @@
 
 <link rel="alternate" type="application/atom+xml" title="大江小浪" href="/atom.xml">
 
-
-
 <!-- 标题字体。霞鹜文楷按 unicode-range 切成近百个分片，浏览器只下载页面真正用到的字，首屏通常 100~300KB -->
 <link rel="preconnect" href="https://npm.elemecdn.com" crossorigin>
-
 <link rel="stylesheet" href="https://npm.elemecdn.com/lxgw-wenkai-webfont@1.7.0/lxgwwenkai-regular.css">
 <link rel="stylesheet" href="https://npm.elemecdn.com/lxgw-wenkai-webfont@1.7.0/lxgwwenkai-bold.css">
-
-
 
 <!-- 样式：source/css/main.scss 编译产物，全站只需加载这一个 -->
 <link rel="stylesheet" href="/css/main.css">
@@ -41,8 +34,6 @@
 <meta name="generator" content="Hexo 8.1.2"></head>
 <body class="is-home">
   
-
-
 <header class="site-header" id="site-header">
   <div class="wrap">
     
@@ -54,384 +45,233 @@
     </button>
 
     <nav class="nav" id="site-nav">
-      
-        
         <a href="/">首页</a>
-      
-        
         <a href="/links/">独立博客</a>
-      
-        
         <a href="/archives/">我的文章</a>
-      
-        
-        
         <a href="/about/">关于我</a>
-      
-        
     </nav>
   </div>
 </header>
 
   
-
   
   <div class="home-layout">
     <main class="home-main">
       <div class="card-list">
-        
           
-
 <article class="card">
   <div class="card-top">
     <h2 class="card-title"><a href="/2017/08/25/20170825-jdbc-exception-about-null-time/">Logstash使用jdbc_input同步Mysql数据时遇到的空时间SQLException问题</a></h2>
   </div>
 
-  
     <p class="card-excerpt">今天在使用Logstash的jdbc_input插件同步Mysql数据时，本来应该能搜索出10条数据，结果在Elasticsearch中只看到了4条，终端中只给出了如下信息 1 [2017-0……</p>
-  
 
   <div class="card-meta">
-    
     2017-08-25
-    
       <span class="dot">·</span>239 字
-    
-    
       <span class="dot">·</span>1 分钟
-    
   </div>
 </article>
 
           
-        
-          
-
 <article class="card">
   <div class="card-top">
     <h2 class="card-title"><a href="/2017/08/24/20170824-elk-dynamic-templates/">使用Logstash创建ES映射模版并进行数据默认的动态映射规则</a></h2>
   </div>
 
-  
     <p class="card-excerpt">本文配置为 ELK 即（Elasticsearch、Logstash、Kibana）5.5.1。 Elasticsearch 能够自动检测字段的类型并进行映射，例如引号内的字段映射为 Stri……</p>
-  
 
   <div class="card-meta">
-    
     2017-08-24
-    
       <span class="dot">·</span>552 字
-    
-    
       <span class="dot">·</span>1 分钟
-    
   </div>
 </article>
 
-          
             
           
-        
-          
-
 <article class="card">
   <div class="card-top">
     <h2 class="card-title"><a href="/2017/08/19/20170819-install-logstash-plugin-offline/">如何进行Logstash logstash-input-jdbc插件的离线安装</a></h2>
   </div>
 
-  
     <p class="card-excerpt">我们单位的服务器位于隔离区，不允许链接互联网，因此整理了在ELK集群上离线安装Logstash的jdbc input插件的方法，供大家参考。 总体思路是需要一台中转的机器，这台机器需要能够访问……</p>
-  
 
   <div class="card-meta">
-    
     2017-08-19
-    
       <span class="dot">·</span>304 字
-    
-    
       <span class="dot">·</span>1 分钟
-    
   </div>
 </article>
 
           
-        
-          
-
 <article class="card">
   <div class="card-top">
     <h2 class="card-title"><a href="/2017/08/18/20170818-change-openjdk-to-oraclejdk/">将Linux默认的OpenJDK替换为Oracle JDK</a></h2>
   </div>
 
-  
     <p class="card-excerpt">在使用Logstash安装插件的时候，发生了一个错误，如下： 1 ERROR: Something went wrong when installing logstash-input-jdbc……</p>
-  
 
   <div class="card-meta">
-    
     2017-08-18
-    
       <span class="dot">·</span>801 字
-    
-    
       <span class="dot">·</span>2 分钟
-    
   </div>
 </article>
 
           
-        
-          
-
 <article class="card">
   <div class="card-top">
     <h2 class="card-title"><a href="/2017/08/11/20170811-elasticsearch-data-mapping-in-logstash/">Logstash中如何处理到ElasticSearch的数据映射</a></h2>
   </div>
 
-  
     <p class="card-excerpt">Logstash作为一个数据处理管道，提供了丰富的插件，能够从不同数据源获取用户数据，进行处理后发送给各种各样的后台。这中间，最关键的就是要对数据的类型就行定义或映射。 本文讨论的 ELK 版……</p>
-  
 
   <div class="card-meta">
-    
     2017-08-11
-    
       <span class="dot">·</span>1861 字
-    
-    
       <span class="dot">·</span>5 分钟
-    
   </div>
 </article>
 
           
-        
-          
-
 <article class="card">
   <div class="card-top">
     <h2 class="card-title"><a href="/2017/08/10/20170810-apache-log-analyse-with-elk/">Filebeat+Logstash+ElasticSearch+Kibana搭建Apache访问日志解析平台</a></h2>
   </div>
 
-  
     <p class="card-excerpt">对于ELK还不太熟悉的同学可以参考我前面的两篇文章 ElasticSearch + Logstash + Kibana 搭建笔记 、 Log stash学习笔记（一） ，本文搭建了一套专门访问……</p>
-  
 
   <div class="card-meta">
-    
     2017-08-10
-    
       <span class="dot">·</span>842 字
-    
-    
       <span class="dot">·</span>2 分钟
-    
   </div>
 </article>
 
           
-        
-          
-
 <article class="card">
   <div class="card-top">
     <h2 class="card-title"><a href="/2017/08/09/20170809-logstash-learning/">Logstash学习笔记（一）</a></h2>
   </div>
 
-  
     <p class="card-excerpt">Logstash是一款开源的数据收集引擎，具备实时管道处理能力。简单来说，logstash作为数据源与数据存储分析工具之间的桥梁，结合 ElasticSearch以及Kibana，能够极大方便……</p>
-  
 
   <div class="card-meta">
-    
     2017-08-09
-    
       <span class="dot">·</span>694 字
-    
-    
       <span class="dot">·</span>2 分钟
-    
   </div>
 </article>
 
           
-        
-          
-
 <article class="card">
   <div class="card-top">
     <h2 class="card-title"><a href="/2017/08/07/20170808-plupload-parameters/">Plupload设置自定义参数</a></h2>
   </div>
 
-  
     <p class="card-excerpt">在HTML 5比较流行的当下，Plupload是文件上传的不二之选，特别是Adobe宣布2020年将停止对Flash的更新支持。本文记录一下如何在上传文件的时候，传递自定义参数。 了解到两种方……</p>
-  
 
   <div class="card-meta">
-    
     2017-08-07
-    
       <span class="dot">·</span>481 字
-    
-    
       <span class="dot">·</span>1 分钟
-    
   </div>
 </article>
 
           
-        
-          
-
 <article class="card">
   <div class="card-top">
     <h2 class="card-title"><a href="/2017/08/07/20170807-install-elk/">ElasticSearch + Logstash + Kibana 搭建笔记</a></h2>
   </div>
 
-  
     <p class="card-excerpt">ElasticSearch 安装 1、下载 ElasticSearch ，本文使用的版本为 5.5.1。 2、配置 1 2 3 4 path.data: /data/es #数据路径 path……</p>
-  
 
   <div class="card-meta">
-    
     2017-08-07
-    
       <span class="dot">·</span>1008 字
-    
-    
       <span class="dot">·</span>3 分钟
-    
   </div>
 </article>
 
           
-        
-          
-
 <article class="card">
   <div class="card-top">
     <h2 class="card-title"><a href="/2017/08/02/20170802-feature-image-in-wordpress/">Wordpress中文章的特色图像Featured Image究竟存在哪里？</a></h2>
   </div>
 
-  
     <p class="card-excerpt">最近项目需要，分析了一下Wordpress的特色图像 Feature Image的上传、保存方式，这一分析觉得Wordpress的数据结构设计还真是有想法。 先简单说一下结论： Wordpre……</p>
-  
 
   <div class="card-meta">
-    
     2017-08-02
-    
       <span class="dot">·</span>1452 字
-    
-    
       <span class="dot">·</span>4 分钟
-    
   </div>
 </article>
 
-          
-        
       </div>
-      
-<nav class="pagination" aria-label="分页导航">
+      <nav class="pagination" aria-label="分页导航">
   <a class="extend prev" rel="prev" href="/page/38/">上一页</a><a class="page-number" href="/">1</a><span class="space">…</span><a class="page-number" href="/page/38/">38</a><span class="page-number current">39</span><a class="page-number" href="/page/40/">40</a><span class="space">…</span><a class="page-number" href="/page/65/">65</a><a class="extend next" rel="next" href="/page/40/">下一页</a>
 </nav>
 
-
     </main>
-    
+    <aside class="home-side is-sticky">
 
-<aside class="home-side is-sticky">
-
-  
   <div class="side-card">
-    
       <div class="qr qr--head"><img src="/assets/wechat-qr.jpg" alt="微信公众号"></div>
-    
 
     <div class="side-name">大江小浪</div>
 
-    
       <div class="side-desc">A FULL STACK DREAMER!</div>
-    
 
-    
       <div class="side-divider side-divider--gap"></div>
-    
 
 
-    
-
-    
     <div class="social">
-      
         <a href="https://github.com/cocowool" target="_blank" rel="noopener">GitHub</a>
-      
         <a href="mailto:cocowool@qq.com" target="_blank" rel="noopener">邮箱</a>
-      
     </div>
-    
   </div>
-  
 
   <div class="ad-slot ad-slot--side ad-slot--live"><ins class="adsbygoogle" style="display:block;width:100%" data-ad-client="ca-pub-2449691085720111" data-ad-slot="7013232113" data-ad-format="auto" data-full-width-responsive="true"></ins></div><script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
 
-  
   <div class="side-card side-card--links">
     <ul class="side-links">
-      
         <li>
           <a href="/archives/">
             文章归档
-            
             <span>650</span>
           </a>
         </li>
-      
         <li>
           <a href="/categories/">
             全部分类
-            
             <span>8</span>
           </a>
         </li>
-      
         <li>
           <a href="/links/">
             独立博客
-            
             <span>267</span>
           </a>
         </li>
-      
     </ul>
   </div>
-  
 
 </aside>
 
-
   </div>
 
 
-
-  
-<footer class="site-footer">
+  <footer class="site-footer">
   <div class="wrap">
     <span class="copyright">
       © 2016–2026 大江小浪
-      
         · 由 <a href="https://hexo.io" target="_blank" rel="noopener">Hexo</a> 驱动，主题 Historical
-      
     </span>
     <span class="footer-extra">
-      
-      
         <a href="/atom.xml">RSS</a>
-      
         <a href="/sitemap.xml">站点地图</a>
-      
       <a href="/">回到首页</a>
     </span>
   </div>
@@ -439,11 +279,7 @@
 
 <button class="to-top" id="to-top" type="button" aria-label="回到顶部" hidden>↑</button>
 
-  
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2449691085720111" crossorigin="anonymous"></script>
-
-
-
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2449691085720111" crossorigin="anonymous"></script>
 
 <script>
 var _hmt = _hmt || [];
@@ -454,7 +290,6 @@ var _hmt = _hmt || [];
   s.parentNode.insertBefore(hm, s);
 })();
 </script>
-
 
 <script src="/js/main.js" defer></script>
 

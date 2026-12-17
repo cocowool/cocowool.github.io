@@ -1,8 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-  
-<meta charset="utf-8">
+  <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#FBF8F1">
 
@@ -10,7 +9,6 @@
 <meta name="description" content="努力写一个有趣的Kafka学习系列。">
 <meta name="keywords" content="大江小浪,运维,开发,Vibe Coding,生活,马拉松">
 <meta name="indi-site-verification" content="a2c5c1fe0ad56b109aa932164af070d6">
-
 <link rel="canonical" href="http://www.popsite.cn/2021/09/01/20210901-kafka-basics-01/">
 
 <!-- 站点信息 -->
@@ -25,25 +23,17 @@
 
 <link rel="alternate" type="application/atom+xml" title="大江小浪" href="/atom.xml">
 
-
-
 <!-- 标题字体。霞鹜文楷按 unicode-range 切成近百个分片，浏览器只下载页面真正用到的字，首屏通常 100~300KB -->
 <link rel="preconnect" href="https://npm.elemecdn.com" crossorigin>
-
 <link rel="stylesheet" href="https://npm.elemecdn.com/lxgw-wenkai-webfont@1.7.0/lxgwwenkai-regular.css">
 <link rel="stylesheet" href="https://npm.elemecdn.com/lxgw-wenkai-webfont@1.7.0/lxgwwenkai-bold.css">
-
-
 
 <!-- 样式：source/css/main.scss 编译产物，全站只需加载这一个 -->
 <link rel="stylesheet" href="/css/main.css">
 
 <meta name="generator" content="Hexo 8.1.2"></head>
 <body class="is-post">
-  
-
-<div class="reading-progress" id="reading-progress"></div>
-
+  <div class="reading-progress" id="reading-progress"></div>
 
 <header class="site-header" id="site-header">
   <div class="wrap">
@@ -56,32 +46,19 @@
     </button>
 
     <nav class="nav" id="site-nav">
-      
-        
         <a href="/">首页</a>
-      
-        
         <a href="/links/">独立博客</a>
-      
-        
         <a href="/archives/">我的文章</a>
-      
-        
-        
         <a href="/about/">关于我</a>
-      
-        
     </nav>
   </div>
 </header>
 
-  
-<div class="post-wrap">
+  <div class="post-wrap">
 
   <article class="post">
     <div class="crumb">
       <a href="/">首页</a>
-      
     </div>
 
     <h1>Kafka学习笔记一：快速入门</h1>
@@ -191,23 +168,17 @@
 
     
 
-    
 
-    
       <div class="post-copyright">
         <b>版权声明</b>
         <span>本文采用 CC BY-NC-SA 4.0 许可协议，转载请注明出处。</span>
       </div>
-    
 
-    
       <nav class="post-nav">
-        
           <a class="post-nav-item post-nav-prev" href="/2021/09/02/20210902-macos-catalina-parallelsdesktop-error/">
             <em>上一篇</em>
             <b>记录一次 Parallels Desktop 故障解决过程</b>
           </a>
-        
         
           <a class="post-nav-item post-nav-next" href="/2021/08/21/20210821-redis-basis/">
             <em>下一篇</em>
@@ -215,35 +186,25 @@
           </a>
         
       </nav>
-    
   </article>
 
-  
-<aside class="toc" id="toc">
+  <aside class="toc" id="toc">
   <div class="toc-title">目 录</div>
   <ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%8E%86%E5%8F%B2"><span class="toc-text">历史</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%89%B9%E6%80%A7"><span class="toc-text">特性</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%A0%B8%E5%BF%83%E7%89%B9%E6%80%A7"><span class="toc-text">核心特性</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%A0%B8%E5%BF%83API"><span class="toc-text">核心API</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Topic-%E5%92%8C-Log"><span class="toc-text">Topic 和 Log</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Producer"><span class="toc-text">Producer</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%B8%A4%E7%A7%8D%E6%A8%A1%E5%9E%8B%E7%9A%84%E5%AF%B9%E6%AF%94"><span class="toc-text">两种模型的对比</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Kafka%E8%BF%98%E6%98%AF%E4%B8%80%E4%B8%AA%E5%A5%BD%E7%9A%84%E5%AD%98%E5%82%A8%E7%B3%BB%E7%BB%9F"><span class="toc-text">Kafka还是一个好的存储系统</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%B5%81%E5%BC%8F%E6%B6%88%E6%81%AF%E5%A4%84%E7%90%86"><span class="toc-text">流式消息处理</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%85%8D%E7%BD%AE"><span class="toc-text">配置</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%B8%B8%E7%94%A8%E6%93%8D%E4%BD%9C"><span class="toc-text">常用操作</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%9F%A5%E7%9C%8BKafka%E9%9B%86%E7%BE%A4Topic"><span class="toc-text">查看Kafka集群Topic</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%9F%A5%E7%9C%8BKafka%E9%9B%86%E7%BE%A4Topic%E6%8F%8F%E8%BF%B0%E4%BF%A1%E6%81%AF"><span class="toc-text">查看Kafka集群Topic描述信息</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%9F%A5%E7%9C%8B-consumer-group-%E5%88%97%E8%A1%A8"><span class="toc-text">查看 consumer group 列表</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%8E%B7%E5%8F%96%E6%9F%90%E4%B8%AATopic%E5%86%85%E5%AE%B9%EF%BC%88%E6%B6%88%E8%B4%B9%E5%86%85%E5%AE%B9%EF%BC%89"><span class="toc-text">获取某个Topic内容（消费内容）</span></a></li></ol></li></ol>
 </aside>
 
 
-
 </div>
 
-  
-<footer class="site-footer">
+  <footer class="site-footer">
   <div class="wrap">
     <span class="copyright">
       © 2016–2026 大江小浪
-      
         · 由 <a href="https://hexo.io" target="_blank" rel="noopener">Hexo</a> 驱动，主题 Historical
-      
     </span>
     <span class="footer-extra">
-      
-      
         <a href="/atom.xml">RSS</a>
-      
         <a href="/sitemap.xml">站点地图</a>
-      
       <a href="/">回到首页</a>
     </span>
   </div>
@@ -251,11 +212,7 @@
 
 <button class="to-top" id="to-top" type="button" aria-label="回到顶部" hidden>↑</button>
 
-  
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2449691085720111" crossorigin="anonymous"></script>
-
-
-
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2449691085720111" crossorigin="anonymous"></script>
 
 <script>
 var _hmt = _hmt || [];
@@ -266,7 +223,6 @@ var _hmt = _hmt || [];
   s.parentNode.insertBefore(hm, s);
 })();
 </script>
-
 
 <script src="/js/main.js" defer></script>
 

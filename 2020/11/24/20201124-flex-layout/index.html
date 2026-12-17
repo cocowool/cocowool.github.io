@@ -1,8 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-  
-<meta charset="utf-8">
+  <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#FBF8F1">
 
@@ -10,7 +9,6 @@
 <meta name="description" content="CSS的传统布局解决方案，基于盒状模型，依赖`display`属性、`position`属性、`float`属性，对于一些特殊的布局，例如垂直居中，往往要想很多hack的方法来解决。2009年，W3C提出了一种新的方案--Flex布局，可以简便、完整、响应式地实现各种页面布局。目前，它已经得到了所有">
 <meta name="keywords" content="flex,布局,layout,css">
 <meta name="indi-site-verification" content="a2c5c1fe0ad56b109aa932164af070d6">
-
 <link rel="canonical" href="http://www.popsite.cn/2020/11/24/20201124-flex-layout/">
 
 <!-- 站点信息 -->
@@ -25,25 +23,17 @@
 
 <link rel="alternate" type="application/atom+xml" title="大江小浪" href="/atom.xml">
 
-
-
 <!-- 标题字体。霞鹜文楷按 unicode-range 切成近百个分片，浏览器只下载页面真正用到的字，首屏通常 100~300KB -->
 <link rel="preconnect" href="https://npm.elemecdn.com" crossorigin>
-
 <link rel="stylesheet" href="https://npm.elemecdn.com/lxgw-wenkai-webfont@1.7.0/lxgwwenkai-regular.css">
 <link rel="stylesheet" href="https://npm.elemecdn.com/lxgw-wenkai-webfont@1.7.0/lxgwwenkai-bold.css">
-
-
 
 <!-- 样式：source/css/main.scss 编译产物，全站只需加载这一个 -->
 <link rel="stylesheet" href="/css/main.css">
 
 <meta name="generator" content="Hexo 8.1.2"></head>
 <body class="is-post">
-  
-
-<div class="reading-progress" id="reading-progress"></div>
-
+  <div class="reading-progress" id="reading-progress"></div>
 
 <header class="site-header" id="site-header">
   <div class="wrap">
@@ -56,34 +46,20 @@
     </button>
 
     <nav class="nav" id="site-nav">
-      
-        
         <a href="/">首页</a>
-      
-        
         <a href="/links/">独立博客</a>
-      
-        
         <a href="/archives/">我的文章</a>
-      
-        
-        
         <a href="/about/">关于我</a>
-      
-        
     </nav>
   </div>
 </header>
 
-  
-<div class="post-wrap">
+  <div class="post-wrap">
 
   <article class="post">
     <div class="crumb">
       <a href="/">首页</a>
-      
         <span>/</span> <a href="/categories/%E5%BC%80%E5%8F%91/">开发</a>
-      
     </div>
 
     <h1>学好Flex布局并不容易</h1>
@@ -237,23 +213,17 @@
 
     
 
-    
 
-    
       <div class="post-copyright">
         <b>版权声明</b>
         <span>本文采用 CC BY-NC-SA 4.0 许可协议，转载请注明出处。</span>
       </div>
-    
 
-    
       <nav class="post-nav">
-        
           <a class="post-nav-item post-nav-prev" href="/2020/12/03/20201203-system-disaster/">
             <em>上一篇</em>
             <b>RTO/RPO驱动的系统可靠性架构设计</b>
           </a>
-        
         
           <a class="post-nav-item post-nav-next" href="/2020/11/23/20201123-nginx-rewrite/">
             <em>下一篇</em>
@@ -261,35 +231,25 @@
           </a>
         
       </nav>
-    
   </article>
 
-  
-<aside class="toc" id="toc">
+  <aside class="toc" id="toc">
   <div class="toc-title">目 录</div>
   <ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#1-Flex%E5%B8%83%E5%B1%80%E4%BB%8B%E7%BB%8D"><span class="toc-text">1. Flex布局介绍</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#2-%E5%9F%BA%E6%9C%AC%E6%A6%82%E5%BF%B5"><span class="toc-text">2. 基本概念</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#3-Flex%E5%AE%B9%E5%99%A8%E7%9A%84%E5%B1%9E%E6%80%A7"><span class="toc-text">3. Flex容器的属性</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#3-1-flex-direction"><span class="toc-text">3.1 flex-direction</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3-2-flex-wrap"><span class="toc-text">3.2 flex-wrap</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3-3-flex-flow"><span class="toc-text">3.3 flex-flow</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3-4-justify-content"><span class="toc-text">3.4 justify-content</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3-5-align-items"><span class="toc-text">3.5 align-items</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3-6-align-content"><span class="toc-text">3.6 align-content</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#4-%E9%A1%B9%E7%9B%AE%E7%9A%84%E5%B1%9E%E6%80%A7"><span class="toc-text">4. 项目的属性</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#4-1-order"><span class="toc-text">4.1 order</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4-2-flex-grow"><span class="toc-text">4.2 flex-grow</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4-3-flex-shrink"><span class="toc-text">4.3 flex-shrink</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4-4-flex-basis"><span class="toc-text">4.4 flex-basis</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4-5-flex"><span class="toc-text">4.5 flex</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4-6-align-self%E5%B1%9E%E6%80%A7"><span class="toc-text">4.6 align-self属性</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#5-%E6%B5%8F%E8%A7%88%E5%99%A8%E6%94%AF%E6%8C%81"><span class="toc-text">5. 浏览器支持</span></a></li></ol>
 </aside>
 
 
-
 </div>
 
-  
-<footer class="site-footer">
+  <footer class="site-footer">
   <div class="wrap">
     <span class="copyright">
       © 2016–2026 大江小浪
-      
         · 由 <a href="https://hexo.io" target="_blank" rel="noopener">Hexo</a> 驱动，主题 Historical
-      
     </span>
     <span class="footer-extra">
-      
-      
         <a href="/atom.xml">RSS</a>
-      
         <a href="/sitemap.xml">站点地图</a>
-      
       <a href="/">回到首页</a>
     </span>
   </div>
@@ -297,11 +257,7 @@
 
 <button class="to-top" id="to-top" type="button" aria-label="回到顶部" hidden>↑</button>
 
-  
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2449691085720111" crossorigin="anonymous"></script>
-
-
-
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2449691085720111" crossorigin="anonymous"></script>
 
 <script>
 var _hmt = _hmt || [];
@@ -312,7 +268,6 @@ var _hmt = _hmt || [];
   s.parentNode.insertBefore(hm, s);
 })();
 </script>
-
 
 <script src="/js/main.js" defer></script>
 

@@ -1,8 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-  
-<meta charset="utf-8">
+  <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#FBF8F1">
 
@@ -10,7 +9,6 @@
 <meta name="description" content="Elasticsearch的出现很好的提供了搜索与分析能力，并且具备了实时响应、快速扩展、海量数据存储等等能力，非常方便、快速的满足了用户场景的需求。">
 <meta name="keywords" content="elasticsearch,elasticsearch监控,elasticsearch监控指南">
 <meta name="indi-site-verification" content="a2c5c1fe0ad56b109aa932164af070d6">
-
 <link rel="canonical" href="http://www.popsite.cn/2020/03/15/20200315-es-monitoring-guide/">
 
 <!-- 站点信息 -->
@@ -25,25 +23,17 @@
 
 <link rel="alternate" type="application/atom+xml" title="大江小浪" href="/atom.xml">
 
-
-
 <!-- 标题字体。霞鹜文楷按 unicode-range 切成近百个分片，浏览器只下载页面真正用到的字，首屏通常 100~300KB -->
 <link rel="preconnect" href="https://npm.elemecdn.com" crossorigin>
-
 <link rel="stylesheet" href="https://npm.elemecdn.com/lxgw-wenkai-webfont@1.7.0/lxgwwenkai-regular.css">
 <link rel="stylesheet" href="https://npm.elemecdn.com/lxgw-wenkai-webfont@1.7.0/lxgwwenkai-bold.css">
-
-
 
 <!-- 样式：source/css/main.scss 编译产物，全站只需加载这一个 -->
 <link rel="stylesheet" href="/css/main.css">
 
 <meta name="generator" content="Hexo 8.1.2"></head>
 <body class="is-post">
-  
-
-<div class="reading-progress" id="reading-progress"></div>
-
+  <div class="reading-progress" id="reading-progress"></div>
 
 <header class="site-header" id="site-header">
   <div class="wrap">
@@ -56,32 +46,19 @@
     </button>
 
     <nav class="nav" id="site-nav">
-      
-        
         <a href="/">首页</a>
-      
-        
         <a href="/links/">独立博客</a>
-      
-        
         <a href="/archives/">我的文章</a>
-      
-        
-        
         <a href="/about/">关于我</a>
-      
-        
     </nav>
   </div>
 </header>
 
-  
-<div class="post-wrap">
+  <div class="post-wrap">
 
   <article class="post">
     <div class="crumb">
       <a href="/">首页</a>
-      
     </div>
 
     <h1>Elasticsearch监控指南</h1>
@@ -254,29 +231,20 @@
 
     
 
-    
       <div class="post-tags">
-        
           <a href="/tags/Elasticsearch/">Elasticsearch</a>
-        
       </div>
-    
 
-    
       <div class="post-copyright">
         <b>版权声明</b>
         <span>本文采用 CC BY-NC-SA 4.0 许可协议，转载请注明出处。</span>
       </div>
-    
 
-    
       <nav class="post-nav">
-        
           <a class="post-nav-item post-nav-prev" href="/2020/03/29/20200326-google-adsense-error/">
             <em>上一篇</em>
             <b>Google广告显示不正确的问题</b>
           </a>
-        
         
           <a class="post-nav-item post-nav-next" href="/2020/03/14/20200314-write-hexo-with-typora/">
             <em>下一篇</em>
@@ -284,35 +252,25 @@
           </a>
         
       </nav>
-    
   </article>
 
-  
-<aside class="toc" id="toc">
+  <aside class="toc" id="toc">
   <div class="toc-title">目 录</div>
   <ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#1-Elasticsearch%E4%BB%8B%E7%BB%8D"><span class="toc-text">1. Elasticsearch介绍</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#2-%E7%9B%91%E6%8E%A7%E6%96%B9%E6%B3%95%E8%AE%BA"><span class="toc-text">2. 监控方法论</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#2-1-%E9%9C%80%E8%A6%81%E5%85%B3%E6%B3%A8%E7%9B%91%E6%8E%A7%E7%9A%84%E5%9C%BA%E6%99%AF"><span class="toc-text">2.1 需要关注监控的场景</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#2-2-%E4%BE%9B%E5%8F%82%E8%80%83%E7%9A%84%E7%9B%91%E6%8E%A7%E5%8E%9F%E5%88%99"><span class="toc-text">2.2 供参考的监控原则</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#3-Elasticsearch%E7%9B%91%E6%8E%A7"><span class="toc-text">3. Elasticsearch监控</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#3-1-Elasticsearch-%E5%B7%A5%E4%BD%9C%E5%8E%9F%E7%90%86"><span class="toc-text">3.1 Elasticsearch 工作原理</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3-2-Elasticsearch%E5%9F%BA%E6%9C%AC%E6%9C%AF%E8%AF%AD"><span class="toc-text">3.2 Elasticsearch基本术语</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3-3-ES%E9%9B%86%E7%BE%A4%E6%89%A9%E5%B1%95"><span class="toc-text">3.3 ES集群扩展</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3-4-Elasticsearch-%E5%92%8C-Java"><span class="toc-text">3.4 Elasticsearch 和 Java</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3-5-%E7%B4%A2%E5%BC%95%E5%A6%82%E4%BD%95%E5%B7%A5%E4%BD%9C"><span class="toc-text">3.5 索引如何工作</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3-6-%E6%9F%A5%E8%AF%A2%E6%93%8D%E4%BD%9C"><span class="toc-text">3.6 查询操作</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%8F%82%E8%80%83%E8%B5%84%E6%96%99"><span class="toc-text">参考资料</span></a></li></ol>
 </aside>
 
 
-
 </div>
 
-  
-<footer class="site-footer">
+  <footer class="site-footer">
   <div class="wrap">
     <span class="copyright">
       © 2016–2026 大江小浪
-      
         · 由 <a href="https://hexo.io" target="_blank" rel="noopener">Hexo</a> 驱动，主题 Historical
-      
     </span>
     <span class="footer-extra">
-      
-      
         <a href="/atom.xml">RSS</a>
-      
         <a href="/sitemap.xml">站点地图</a>
-      
       <a href="/">回到首页</a>
     </span>
   </div>
@@ -320,11 +278,7 @@
 
 <button class="to-top" id="to-top" type="button" aria-label="回到顶部" hidden>↑</button>
 
-  
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2449691085720111" crossorigin="anonymous"></script>
-
-
-
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2449691085720111" crossorigin="anonymous"></script>
 
 <script>
 var _hmt = _hmt || [];
@@ -335,7 +289,6 @@ var _hmt = _hmt || [];
   s.parentNode.insertBefore(hm, s);
 })();
 </script>
-
 
 <script src="/js/main.js" defer></script>
 

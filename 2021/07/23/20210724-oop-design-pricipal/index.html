@@ -1,8 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-  
-<meta charset="utf-8">
+  <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#FBF8F1">
 
@@ -10,7 +9,6 @@
 <meta name="description" content="面向对象程序设计过程中，有几大原则应该为所有进行面向程序编程的人员熟悉。即便一开始不掌握这些原则，等实践经验积累到一定程度，回过头来再思考一下这些原则，你就会发现实践也会将你引向这些原则，殊途同归。">
 <meta name="keywords" content="大江小浪,运维,开发,Vibe Coding,生活,马拉松">
 <meta name="indi-site-verification" content="a2c5c1fe0ad56b109aa932164af070d6">
-
 <link rel="canonical" href="http://www.popsite.cn/2021/07/23/20210724-oop-design-pricipal/">
 
 <!-- 站点信息 -->
@@ -25,25 +23,17 @@
 
 <link rel="alternate" type="application/atom+xml" title="大江小浪" href="/atom.xml">
 
-
-
 <!-- 标题字体。霞鹜文楷按 unicode-range 切成近百个分片，浏览器只下载页面真正用到的字，首屏通常 100~300KB -->
 <link rel="preconnect" href="https://npm.elemecdn.com" crossorigin>
-
 <link rel="stylesheet" href="https://npm.elemecdn.com/lxgw-wenkai-webfont@1.7.0/lxgwwenkai-regular.css">
 <link rel="stylesheet" href="https://npm.elemecdn.com/lxgw-wenkai-webfont@1.7.0/lxgwwenkai-bold.css">
-
-
 
 <!-- 样式：source/css/main.scss 编译产物，全站只需加载这一个 -->
 <link rel="stylesheet" href="/css/main.css">
 
 <meta name="generator" content="Hexo 8.1.2"></head>
 <body class="is-post">
-  
-
-<div class="reading-progress" id="reading-progress"></div>
-
+  <div class="reading-progress" id="reading-progress"></div>
 
 <header class="site-header" id="site-header">
   <div class="wrap">
@@ -56,32 +46,19 @@
     </button>
 
     <nav class="nav" id="site-nav">
-      
-        
         <a href="/">首页</a>
-      
-        
         <a href="/links/">独立博客</a>
-      
-        
         <a href="/archives/">我的文章</a>
-      
-        
-        
         <a href="/about/">关于我</a>
-      
-        
     </nav>
   </div>
 </header>
 
-  
-<div class="post-wrap">
+  <div class="post-wrap">
 
   <article class="post">
     <div class="crumb">
       <a href="/">首页</a>
-      
     </div>
 
     <h1>面向对象设计原则</h1>
@@ -105,29 +82,20 @@
 
     
 
-    
       <div class="post-tags">
-        
           <a href="/tags/%E7%BC%96%E7%A8%8B-%E9%9D%A2%E5%90%91%E5%AF%B9%E8%B1%A1%E7%BC%96%E7%A8%8B-%E8%AE%BE%E8%AE%A1%E5%8E%9F%E5%88%99/">编程, 面向对象编程, 设计原则</a>
-        
       </div>
-    
 
-    
       <div class="post-copyright">
         <b>版权声明</b>
         <span>本文采用 CC BY-NC-SA 4.0 许可协议，转载请注明出处。</span>
       </div>
-    
 
-    
       <nav class="post-nav">
-        
           <a class="post-nav-item post-nav-prev" href="/2021/07/27/20210727-node-sass-problem/">
             <em>上一篇</em>
             <b>node-sass安装遇到的错误</b>
           </a>
-        
         
           <a class="post-nav-item post-nav-next" href="/2021/07/15/20210715-java-compile/">
             <em>下一篇</em>
@@ -135,35 +103,25 @@
           </a>
         
       </nav>
-    
   </article>
 
-  
-<aside class="toc" id="toc">
+  <aside class="toc" id="toc">
   <div class="toc-title">目 录</div>
   <ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%80%E3%80%81%E5%8D%95%E4%B8%80%E8%81%8C%E8%B4%A3%E5%8E%9F%E5%88%99%E3%80%82-SRP%EF%BC%9ASingle-responsibility-principle"><span class="toc-text">一、单一职责原则。(SRP：Single responsibility principle)</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BA%8C%E3%80%81%E5%BC%80%E9%97%AD%E5%8E%9F%E5%88%99%E3%80%82-OCP%EF%BC%9AOpen-Closed-Principle"><span class="toc-text">二、开闭原则。(OCP：Open Closed Principle)</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%89%E3%80%81%E9%87%8C%E6%B0%8F%E6%9B%BF%E6%8D%A2%E5%8E%9F%E5%88%99%E3%80%82-LSP%EF%BC%9ALiskov-Substitution-Principle"><span class="toc-text">三、里氏替换原则。(LSP：Liskov Substitution Principle)</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%9B%9B%E3%80%81%E4%BE%9D%E8%B5%96%E5%80%92%E7%BD%AE%E5%8E%9F%E5%88%99%E3%80%82-DIP%EF%BC%9ADependence-Inversion-Principle"><span class="toc-text">四、依赖倒置原则。(DIP：Dependence Inversion Principle)</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BA%94%E3%80%81%E6%8E%A5%E5%8F%A3%E9%9A%94%E7%A6%BB%E5%8E%9F%E5%88%99%E3%80%82-ISP%EF%BC%9AInterface-Segregation-Principle"><span class="toc-text">五、接口隔离原则。(ISP：Interface Segregation Principle)</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%85%AD%E3%80%81%E5%90%88%E6%88%90%E5%A4%8D%E7%94%A8%E5%8E%9F%E5%88%99%E3%80%82-CRP%EF%BC%9AComposite-Reuse-Principle"><span class="toc-text">六、合成复用原则。(CRP：Composite Reuse Principle)</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%83%E3%80%81%E8%BF%AA%E7%B1%B3%E7%89%B9%E6%B3%95%E5%88%99%E3%80%82-LOD%EF%BC%9ALaw-of-Demeter"><span class="toc-text">七、迪米特法则。(LOD：Law of Demeter)</span></a></li></ol>
 </aside>
 
 
-
 </div>
 
-  
-<footer class="site-footer">
+  <footer class="site-footer">
   <div class="wrap">
     <span class="copyright">
       © 2016–2026 大江小浪
-      
         · 由 <a href="https://hexo.io" target="_blank" rel="noopener">Hexo</a> 驱动，主题 Historical
-      
     </span>
     <span class="footer-extra">
-      
-      
         <a href="/atom.xml">RSS</a>
-      
         <a href="/sitemap.xml">站点地图</a>
-      
       <a href="/">回到首页</a>
     </span>
   </div>
@@ -171,11 +129,7 @@
 
 <button class="to-top" id="to-top" type="button" aria-label="回到顶部" hidden>↑</button>
 
-  
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2449691085720111" crossorigin="anonymous"></script>
-
-
-
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2449691085720111" crossorigin="anonymous"></script>
 
 <script>
 var _hmt = _hmt || [];
@@ -186,7 +140,6 @@ var _hmt = _hmt || [];
   s.parentNode.insertBefore(hm, s);
 })();
 </script>
-
 
 <script src="/js/main.js" defer></script>
 

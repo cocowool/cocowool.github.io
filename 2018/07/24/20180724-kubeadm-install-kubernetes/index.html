@@ -1,8 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-  
-<meta charset="utf-8">
+  <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#FBF8F1">
 
@@ -10,7 +9,6 @@
 <meta name="description" content="通过kubeadm安装">
 <meta name="keywords" content="kubernetes,k8s,kubeadm,kubernetes集群安装">
 <meta name="indi-site-verification" content="a2c5c1fe0ad56b109aa932164af070d6">
-
 <link rel="canonical" href="http://www.popsite.cn/2018/07/24/20180724-kubeadm-install-kubernetes/">
 
 <!-- 站点信息 -->
@@ -25,25 +23,17 @@
 
 <link rel="alternate" type="application/atom+xml" title="大江小浪" href="/atom.xml">
 
-
-
 <!-- 标题字体。霞鹜文楷按 unicode-range 切成近百个分片，浏览器只下载页面真正用到的字，首屏通常 100~300KB -->
 <link rel="preconnect" href="https://npm.elemecdn.com" crossorigin>
-
 <link rel="stylesheet" href="https://npm.elemecdn.com/lxgw-wenkai-webfont@1.7.0/lxgwwenkai-regular.css">
 <link rel="stylesheet" href="https://npm.elemecdn.com/lxgw-wenkai-webfont@1.7.0/lxgwwenkai-bold.css">
-
-
 
 <!-- 样式：source/css/main.scss 编译产物，全站只需加载这一个 -->
 <link rel="stylesheet" href="/css/main.css">
 
 <meta name="generator" content="Hexo 8.1.2"></head>
 <body class="is-post">
-  
-
-<div class="reading-progress" id="reading-progress"></div>
-
+  <div class="reading-progress" id="reading-progress"></div>
 
 <header class="site-header" id="site-header">
   <div class="wrap">
@@ -56,32 +46,19 @@
     </button>
 
     <nav class="nav" id="site-nav">
-      
-        
         <a href="/">首页</a>
-      
-        
         <a href="/links/">独立博客</a>
-      
-        
         <a href="/archives/">我的文章</a>
-      
-        
-        
         <a href="/about/">关于我</a>
-      
-        
     </nav>
   </div>
 </header>
 
-  
-<div class="post-wrap">
+  <div class="post-wrap">
 
   <article class="post">
     <div class="crumb">
       <a href="/">首页</a>
-      
     </div>
 
     <h1>kubeadm安装kubernetes V1.11.1 集群</h1>
@@ -180,29 +157,20 @@
 
     
 
-    
       <div class="post-tags">
-        
           <a href="/tags/Kubernetes/">Kubernetes</a>
-        
       </div>
-    
 
-    
       <div class="post-copyright">
         <b>版权声明</b>
         <span>本文采用 CC BY-NC-SA 4.0 许可协议，转载请注明出处。</span>
       </div>
-    
 
-    
       <nav class="post-nav">
-        
           <a class="post-nav-item post-nav-prev" href="/2018/07/25/20180725-use-kubectl-create-deployment/">
             <em>上一篇</em>
             <b>使用kubectl创建部署</b>
           </a>
-        
         
           <a class="post-nav-item post-nav-next" href="/2018/07/19/20180719-install-k8s-offline/">
             <em>下一篇</em>
@@ -210,35 +178,25 @@
           </a>
         
       </nav>
-    
   </article>
 
-  
-<aside class="toc" id="toc">
+  <aside class="toc" id="toc">
   <div class="toc-title">目 录</div>
   <ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#0-kubeadm-%E4%BB%8B%E7%BB%8D%E4%B8%8E%E5%87%86%E5%A4%87%E5%B7%A5%E4%BD%9C"><span class="toc-text">0. kubeadm 介绍与准备工作</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#0-1-%E5%85%B3%E6%8E%89-selinux"><span class="toc-text">0.1 关掉 selinux</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#0-2-%E5%85%B3%E6%8E%89%E9%98%B2%E7%81%AB%E5%A2%99"><span class="toc-text">0.2 关掉防火墙</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#0-3-%E5%85%B3%E9%97%AD-swap"><span class="toc-text">0.3 关闭 swap</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#0-4-%E9%85%8D%E7%BD%AE%E8%BD%AC%E5%8F%91%E5%8F%82%E6%95%B0"><span class="toc-text">0.4 配置转发参数</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#0-5-%E8%AE%BE%E7%BD%AE%E5%9B%BD%E5%86%85-yum-%E6%BA%90"><span class="toc-text">0.5 设置国内 yum 源</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#0-6-%E5%AE%89%E8%A3%85%E4%B8%80%E4%BA%9B%E5%BF%85%E5%A4%87%E7%9A%84%E5%B7%A5%E5%85%B7"><span class="toc-text">0.6 安装一些必备的工具</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#1-%E5%AE%89%E8%A3%85-kubeadm-%E5%BF%85%E9%A1%BB%E7%9A%84%E8%BD%AF%E4%BB%B6%EF%BC%8C%E5%9C%A8%E6%89%80%E6%9C%89%E8%8A%82%E7%82%B9%E4%B8%8A%E8%BF%90%E8%A1%8C"><span class="toc-text">1. 安装 kubeadm 必须的软件，在所有节点上运行</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#1-1-%E5%AE%89%E8%A3%85Docker"><span class="toc-text">1.1 安装Docker</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#1-2-%E5%AE%89%E8%A3%85kubeadm%E3%80%81kubectl%E3%80%81kubelet"><span class="toc-text">1.2 安装kubeadm、kubectl、kubelet</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#2-%E5%AE%89%E8%A3%85Master%E8%8A%82%E7%82%B9"><span class="toc-text">2. 安装Master节点</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#3-Master%E8%8A%82%E7%82%B9%E7%9A%84%E7%BD%91%E7%BB%9C%E9%85%8D%E7%BD%AE"><span class="toc-text">3. Master节点的网络配置</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#4-%E5%8A%A0%E5%85%A5%E8%8A%82%E7%82%B9"><span class="toc-text">4. 加入节点</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#X-%E5%9D%91"><span class="toc-text">X. 坑</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#pause-3-1"><span class="toc-text">pause:3.1</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%B8%A4%E5%8F%B0%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%97%B6%E9%97%B4%E4%B8%8D%E5%90%8C%E6%AD%A5%E3%80%82"><span class="toc-text">两台服务器时间不同步。</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%8F%82%E8%80%83%E8%B5%84%E6%96%99"><span class="toc-text">参考资料</span></a></li></ol>
 </aside>
 
 
-
 </div>
 
-  
-<footer class="site-footer">
+  <footer class="site-footer">
   <div class="wrap">
     <span class="copyright">
       © 2016–2026 大江小浪
-      
         · 由 <a href="https://hexo.io" target="_blank" rel="noopener">Hexo</a> 驱动，主题 Historical
-      
     </span>
     <span class="footer-extra">
-      
-      
         <a href="/atom.xml">RSS</a>
-      
         <a href="/sitemap.xml">站点地图</a>
-      
       <a href="/">回到首页</a>
     </span>
   </div>
@@ -246,11 +204,7 @@
 
 <button class="to-top" id="to-top" type="button" aria-label="回到顶部" hidden>↑</button>
 
-  
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2449691085720111" crossorigin="anonymous"></script>
-
-
-
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2449691085720111" crossorigin="anonymous"></script>
 
 <script>
 var _hmt = _hmt || [];
@@ -261,7 +215,6 @@ var _hmt = _hmt || [];
   s.parentNode.insertBefore(hm, s);
 })();
 </script>
-
 
 <script src="/js/main.js" defer></script>
 

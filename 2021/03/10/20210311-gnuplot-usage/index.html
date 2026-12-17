@@ -1,8 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-  
-<meta charset="utf-8">
+  <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#FBF8F1">
 
@@ -10,7 +9,6 @@
 <meta name="description" content="Gnuplot 是一款非常著名的作图软件，支持Mac、Linux等多种操作系统类型，我曾写过「[Mac OS X下GnuPlot的安装](http://www.edulinks.cn/2011/07/03/20110703-install-gnuplot/)」以及「[利用Apache ab以及GNU">
 <meta name="keywords" content="gnuplot,gnuplot linux,作图,gnuplot 作图">
 <meta name="indi-site-verification" content="a2c5c1fe0ad56b109aa932164af070d6">
-
 <link rel="canonical" href="http://www.popsite.cn/2021/03/10/20210311-gnuplot-usage/">
 
 <!-- 站点信息 -->
@@ -25,25 +23,17 @@
 
 <link rel="alternate" type="application/atom+xml" title="大江小浪" href="/atom.xml">
 
-
-
 <!-- 标题字体。霞鹜文楷按 unicode-range 切成近百个分片，浏览器只下载页面真正用到的字，首屏通常 100~300KB -->
 <link rel="preconnect" href="https://npm.elemecdn.com" crossorigin>
-
 <link rel="stylesheet" href="https://npm.elemecdn.com/lxgw-wenkai-webfont@1.7.0/lxgwwenkai-regular.css">
 <link rel="stylesheet" href="https://npm.elemecdn.com/lxgw-wenkai-webfont@1.7.0/lxgwwenkai-bold.css">
-
-
 
 <!-- 样式：source/css/main.scss 编译产物，全站只需加载这一个 -->
 <link rel="stylesheet" href="/css/main.css">
 
 <meta name="generator" content="Hexo 8.1.2"></head>
 <body class="is-post">
-  
-
-<div class="reading-progress" id="reading-progress"></div>
-
+  <div class="reading-progress" id="reading-progress"></div>
 
 <header class="site-header" id="site-header">
   <div class="wrap">
@@ -56,32 +46,19 @@
     </button>
 
     <nav class="nav" id="site-nav">
-      
-        
         <a href="/">首页</a>
-      
-        
         <a href="/links/">独立博客</a>
-      
-        
         <a href="/archives/">我的文章</a>
-      
-        
-        
         <a href="/about/">关于我</a>
-      
-        
     </nav>
   </div>
 </header>
 
-  
-<div class="post-wrap">
+  <div class="post-wrap">
 
   <article class="post">
     <div class="crumb">
       <a href="/">首页</a>
-      
     </div>
 
     <h1>GNUPLOT使用技巧总结</h1>
@@ -191,23 +168,17 @@
 
     
 
-    
 
-    
       <div class="post-copyright">
         <b>版权声明</b>
         <span>本文采用 CC BY-NC-SA 4.0 许可协议，转载请注明出处。</span>
       </div>
-    
 
-    
       <nav class="post-nav">
-        
           <a class="post-nav-item post-nav-prev" href="/2021/03/12/20210314-john-eckert/">
             <em>上一篇</em>
             <b>约翰·埃克特</b>
           </a>
-        
         
           <a class="post-nav-item post-nav-next" href="/2021/03/09/20210309-zsh-config/">
             <em>下一篇</em>
@@ -215,35 +186,25 @@
           </a>
         
       </nav>
-    
   </article>
 
-  
-<aside class="toc" id="toc">
+  <aside class="toc" id="toc">
   <div class="toc-title">目 录</div>
   <ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%B8%80%E3%80%81%E5%9F%BA%E7%A1%80%E7%AF%87%EF%BC%9A"><span class="toc-text">一、基础篇：</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#2%E3%80%81%E5%90%8C%E6%97%B6%E7%94%BB%E5%A4%9A%E6%9D%A1%E6%9B%B2%E7%BA%BF"><span class="toc-text">2、同时画多条曲线</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3%E3%80%81%E5%85%B3%E4%BA%8E%E5%9B%BE%E4%BE%8B%E7%9A%84%E4%BD%8D%E7%BD%AE"><span class="toc-text">3、关于图例的位置</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4%E3%80%81%E5%85%B3%E4%BA%8E%E5%9D%90%E6%A0%87%E8%BD%B4"><span class="toc-text">4、关于坐标轴</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#5%E3%80%81%E5%9C%A8%E5%9B%BE%E4%B8%AD%E6%8F%92%E5%85%A5%E6%96%87%E5%AD%97"><span class="toc-text">5、在图中插入文字</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#6%E3%80%81%E5%9C%A8%E5%9B%BE%E4%B8%AD%E6%B7%BB%E5%8A%A0%E7%9B%B4%E7%BA%BF%E5%92%8C%E7%AE%AD%E5%A4%B4"><span class="toc-text">6、在图中添加直线和箭头</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#7%E3%80%81%E5%9B%BE%E7%9A%84%E5%A4%A7%E5%B0%8F%E5%92%8C%E4%BD%8D%E7%BD%AE"><span class="toc-text">7、图的大小和位置</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#8%E3%80%81%E7%94%BB%E4%B8%89%E7%BB%B4%E5%9B%BE"><span class="toc-text">8、画三维图</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#9%EF%BC%8E%E5%B0%86%E5%9B%BE%E5%BD%A2%E8%BE%93%E5%87%BA%E5%88%B0%E6%96%87%E4%BB%B6"><span class="toc-text">9．将图形输出到文件</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BA%8C%E3%80%81%E6%8F%90%E9%AB%98%E7%AF%87%EF%BC%9A"><span class="toc-text">二、提高篇：</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#1%E3%80%81%E5%A6%82%E4%BD%95%E5%9C%A8%E5%90%8C%E4%B8%80%E5%BC%A0%E5%9B%BE%E9%87%8C%E5%90%8C%E6%97%B6%E7%94%BB%E5%A4%9A%E4%B8%AA%E5%9B%BE"><span class="toc-text">1、如何在同一张图里同时画多个图</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#2%E3%80%81%E4%BD%9C%E4%BA%8C%E7%BB%B4%E5%9B%BE%E6%97%B6%EF%BC%8C%E5%A6%82%E4%BD%95%E4%BD%BF%E4%B8%A4%E8%BE%B9%E5%9D%90%E6%A0%87%E8%BD%B4%E7%9A%84%E5%8D%95%E4%BD%8D%E9%95%BF%E5%BA%A6%E7%AD%89%E9%95%BF"><span class="toc-text">2、作二维图时，如何使两边坐标轴的单位长度等长</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3%E3%80%81%E5%A6%82%E4%BD%95%E5%9C%A8%E5%90%8C%E4%B8%80%E5%BC%A0%E5%9B%BE%E9%87%8C%E5%88%A9%E7%94%A8%E5%B7%A6%E5%8F%B3%E4%B8%A4%E8%BE%B9%E7%9A%84y%E8%BD%B4%E5%88%86%E5%88%AB%E7%94%BB%E5%9B%BE"><span class="toc-text">3、如何在同一张图里利用左右两边的y轴分别画图</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4%E3%80%81%E5%A6%82%E4%BD%95%E6%8F%92%E5%85%A5%E5%B8%8C%E8%85%8A%E5%AD%97%E6%AF%8D%E5%92%8C%E7%89%B9%E6%AE%8A%E7%AC%A6%E5%8F%B7"><span class="toc-text">4、如何插入希腊字母和特殊符号</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#5%E3%80%81gnuplot%E4%B8%AD%E5%A6%82%E4%BD%95%E6%8F%92%E5%85%A5Angstrom%EF%BC%88%E5%9F%83%EF%BC%89%E8%BF%99%E4%B8%AA%E7%AC%A6%E5%8F%B7-A%E4%B8%8A%E9%9D%A2%E4%B8%80%E4%B8%AA%E5%B0%8F%E5%9C%86%E5%9C%88"><span class="toc-text">5、gnuplot中如何插入Angstrom（埃）这个符号(A上面一个小圆圈)</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#6%E3%80%81gnuplot%E7%94%BB%E7%AD%89%E9%AB%98%E7%BA%BF%E5%9B%BE"><span class="toc-text">6、gnuplot画等高线图</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#7%E3%80%81%E5%A6%82%E4%BD%95%E7%94%BB%E6%BC%82%E4%BA%AE%E7%9A%84pm3d%E5%9B%BE"><span class="toc-text">7、如何画漂亮的pm3d图</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#8%E3%80%81%E5%88%A9%E7%94%A8%E8%84%9A%E6%9C%AC%E6%96%87%E4%BB%B6%E9%81%BF%E5%85%8D%E9%87%8D%E5%A4%8D%E8%BE%93%E5%85%A5"><span class="toc-text">8、利用脚本文件避免重复输入</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#9%E3%80%81%E5%9C%A8gnuplot%E6%A8%A1%E5%BC%8F%E4%B8%8B%E8%BF%90%E8%A1%8Clinux%E5%91%BD%E4%BB%A4"><span class="toc-text">9、在gnuplot模式下运行linux命令</span></a></li></ol>
 </aside>
 
 
-
 </div>
 
-  
-<footer class="site-footer">
+  <footer class="site-footer">
   <div class="wrap">
     <span class="copyright">
       © 2016–2026 大江小浪
-      
         · 由 <a href="https://hexo.io" target="_blank" rel="noopener">Hexo</a> 驱动，主题 Historical
-      
     </span>
     <span class="footer-extra">
-      
-      
         <a href="/atom.xml">RSS</a>
-      
         <a href="/sitemap.xml">站点地图</a>
-      
       <a href="/">回到首页</a>
     </span>
   </div>
@@ -251,11 +212,7 @@
 
 <button class="to-top" id="to-top" type="button" aria-label="回到顶部" hidden>↑</button>
 
-  
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2449691085720111" crossorigin="anonymous"></script>
-
-
-
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2449691085720111" crossorigin="anonymous"></script>
 
 <script>
 var _hmt = _hmt || [];
@@ -266,7 +223,6 @@ var _hmt = _hmt || [];
   s.parentNode.insertBefore(hm, s);
 })();
 </script>
-
 
 <script src="/js/main.js" defer></script>
 
