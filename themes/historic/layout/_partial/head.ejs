@@ -13,6 +13,24 @@
   kw = String(kw).split(',').map(function (s) {
     return s.trim();
   }).filter(Boolean).join(',');
+  // 自定义 meta：在 _config.yml 的 custom_meta 里列出任意 meta 标签。
+  // 每条支持 name / property / http-equiv 三选一，content 必填；站点配置优先于主题配置。
+  var customMeta = [];
+  [].concat(theme.custom_meta || [], config.custom_meta || []).forEach(function (m) {
+    if (!m || m.content == null || String(m.content) === '') return;
+    var attr = m.name ? 'name' : (m.property ? 'property' : (m['http-equiv'] ? 'http-equiv' : ''));
+    if (!attr) return;
+    var tag = String(m[attr]);
+    if (!tag) return;
+    var value = String(m.content);
+    for (var i = 0; i < customMeta.length; i++) {
+      if (customMeta[i].attr === attr && customMeta[i].tag === tag) {
+        customMeta[i].value = value; // 后出现的（站点）覆盖先出现的（主题）
+        return;
+      }
+    }
+    customMeta.push({ attr: attr, tag: tag, value: value });
+  });
   var favicon = theme_asset('favicon');
   var touchIcon = theme_asset('avatar');
   var ogImage = theme_asset('og_image');
@@ -24,6 +42,8 @@
 <title><%= pageTitle %></title>
 <% if (desc) { %><meta name="description" content="<%= desc %>"><% } %>
 <% if (kw) { %><meta name="keywords" content="<%= kw %>"><% } %>
+<% customMeta.forEach(function (m) { %><meta <%- m.attr %>="<%= m.tag %>" content="<%= m.value %>">
+<% }); %>
 <link rel="canonical" href="<%- page.permalink || config.url %>">
 
 <!-- 站点信息 -->
