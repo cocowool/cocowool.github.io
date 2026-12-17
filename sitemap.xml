@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
-    <loc>http://www.popsite.cn/baidu_verify_codeva-lFRExQpfJ8.html</loc>
+    <loc>http://www.popsite.cn/about/index.html</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -29,6 +29,15 @@
   </url>
   
   <url>
+    <loc>http://www.popsite.cn/data/blogs.json</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>http://www.popsite.cn/links/index.html</loc>
     
     <lastmod>2026-12-17</lastmod>
@@ -38,7 +47,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/data/blogs.json</loc>
+    <loc>http://www.popsite.cn/baidu_verify_codeva-lFRExQpfJ8.html</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -65,15 +74,6 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/about/index.html</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>http://www.popsite.cn/2026/12/08/20261208-beijing-snowing/</loc>
     
     <lastmod>2026-12-17</lastmod>
@@ -84,6 +84,15 @@
   
   <url>
     <loc>http://www.popsite.cn/2026/11/30/20261130-sweep-homebrew-legacy/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2026/11/19/20261119-great-ops/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -128,15 +137,6 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2026/11/19/20261119-great-ops/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>http://www.popsite.cn/2026/11/06/20261106-workbuddy-help-improve-blog-theme/</loc>
     
     <lastmod>2026-12-17</lastmod>
@@ -155,7 +155,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2026/11/03/20261103-ankle-hurt/</loc>
+    <loc>http://www.popsite.cn/2026/11/01/20261101-2026ctf-pain-and-gain/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -164,7 +164,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2026/11/01/20261101-2026ctf-pain-and-gain/</loc>
+    <loc>http://www.popsite.cn/2026/11/03/20261103-ankle-hurt/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -200,7 +200,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2026/10/27/20261027-2026-changping-marathon/</loc>
+    <loc>http://www.popsite.cn/2026/10/22/20261022-barbara-liskov/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -209,7 +209,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2026/10/22/20261022-barbara-liskov/</loc>
+    <loc>http://www.popsite.cn/2026/10/27/20261027-2026-changping-marathon/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -236,7 +236,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2026/08/25/20260825-frances-allen/</loc>
+    <loc>http://www.popsite.cn/2026/08/12/20260812-peter-naur/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -254,25 +254,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2026/08/12/20260812-peter-naur/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2026/06/16/20260616-update-hexo-to-8/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2026/06/03/20260603-hello-popsite/</loc>
+    <loc>http://www.popsite.cn/2026/08/25/20260825-frances-allen/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -299,7 +281,16 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2026/05/06/20260506-leonard-adleman/</loc>
+    <loc>http://www.popsite.cn/2026/06/03/20260603-hello-popsite/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2026/06/16/20260616-update-hexo-to-8/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -317,7 +308,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2026/04/21/20260421-adi-shamir/</loc>
+    <loc>http://www.popsite.cn/2026/05/06/20260506-leonard-adleman/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -335,7 +326,25 @@
   </url>
   
   <url>
+    <loc>http://www.popsite.cn/2026/04/21/20260421-adi-shamir/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>http://www.popsite.cn/2026/04/01/20260401-install-kali-again/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2026/03/23/20260323-ronald-rivest/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -353,7 +362,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2026/03/23/20260323-ronald-rivest/</loc>
+    <loc>http://www.popsite.cn/2026/03/06/20260306-install-openclaw-on-macos/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -380,7 +389,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2026/03/06/20260306-install-openclaw-on-macos/</loc>
+    <loc>http://www.popsite.cn/2026/01/21/20260121-yaoqizhi/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -390,15 +399,6 @@
   
   <url>
     <loc>http://www.popsite.cn/2026/02/02/20260202-ole-johan-dahl/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2026/01/21/20260121-yaoqizhi/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -426,24 +426,6 @@
   
   <url>
     <loc>http://www.popsite.cn/2026/01/16/20260116-amir-pnueli/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2025/12/01/20251201-robin-milner/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2025/12/10/20251210-juris-hartmanis/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -488,7 +470,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2025/08/31/20250831-2023-longjianbei/</loc>
+    <loc>http://www.popsite.cn/2025/12/01/20251201-robin-milner/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -497,7 +479,16 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2025/08/12/20250812-antony-hoare/</loc>
+    <loc>http://www.popsite.cn/2025/12/10/20251210-juris-hartmanis/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2025/08/31/20250831-2023-longjianbei/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -524,16 +515,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2025/08/04/20250804-kenneth-iverson/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2025/06/13/20250613-michael-rabin/</loc>
+    <loc>http://www.popsite.cn/2025/08/12/20250812-antony-hoare/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -551,7 +533,25 @@
   </url>
   
   <url>
+    <loc>http://www.popsite.cn/2025/06/13/20250613-michael-rabin/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>http://www.popsite.cn/2025/07/09/20250709-robert-floyd/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2025/08/04/20250804-kenneth-iverson/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -578,15 +578,6 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2025/05/13/20250513-judea-pearl/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>http://www.popsite.cn/2025/04/10/20250410-edgar-codd/</loc>
     
     <lastmod>2026-12-17</lastmod>
@@ -596,7 +587,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2025/03/10/20250310-richard-hamming/</loc>
+    <loc>http://www.popsite.cn/2025/05/13/20250513-judea-pearl/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -606,6 +597,24 @@
   
   <url>
     <loc>http://www.popsite.cn/2025/04/02/20250402-alan-perlis/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2025/02/28/20250228-how-to-measure-devops-cost/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2025/03/10/20250310-richard-hamming/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -632,15 +641,6 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2025/02/28/20250228-how-to-measure-devops-cost/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>http://www.popsite.cn/2025/01/15/20250115-charles-bachman/</loc>
     
     <lastmod>2026-12-17</lastmod>
@@ -659,6 +659,15 @@
   </url>
   
   <url>
+    <loc>http://www.popsite.cn/2024/12/20/20241220-herbert-simon/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>http://www.popsite.cn/2024/12/24/20241224-online-cloud-and-local-cloud/</loc>
     
     <lastmod>2026-12-17</lastmod>
@@ -668,7 +677,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2024/12/20/20241220-herbert-simon/</loc>
+    <loc>http://www.popsite.cn/2024/10/10/20241010-john-hopcroft/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -687,15 +696,6 @@
   
   <url>
     <loc>http://www.popsite.cn/2024/11/22/20241122-allen-newell/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2024/10/10/20241010-john-hopcroft/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -740,7 +740,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2024/09/10/20240910-open-source-responsible-for-anything/</loc>
+    <loc>http://www.popsite.cn/2024/09/13/20240913-beijing-autumn/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -749,7 +749,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2024/09/13/20240913-beijing-autumn/</loc>
+    <loc>http://www.popsite.cn/2024/09/10/20240910-open-source-responsible-for-anything/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -785,7 +785,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2024/06/14/20240614-clear-up-your-macos-timemachine-backups/</loc>
+    <loc>http://www.popsite.cn/2024/06/28/20240628-linux-tc-command/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -794,7 +794,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2024/06/28/20240628-linux-tc-command/</loc>
+    <loc>http://www.popsite.cn/2024/06/14/20240614-clear-up-your-macos-timemachine-backups/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -875,7 +875,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2024/03/08/20240308-manuel-blum/</loc>
+    <loc>http://www.popsite.cn/2024/02/28/20240228-frederick-brooks/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -884,7 +884,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2024/02/28/20240228-frederick-brooks/</loc>
+    <loc>http://www.popsite.cn/2024/03/08/20240308-manuel-blum/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -911,6 +911,42 @@
   </url>
   
   <url>
+    <loc>http://www.popsite.cn/2024/01/09/20240109-ctf-collection/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2024/01/10/20240110-ctf-tools-xray/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2024/01/12/20240112-ctf-tools-sqlmap/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2024/01/16/20240116-ctf-tools-archpr/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>http://www.popsite.cn/2024/01/15/20240115-ctf-tools-dirsearch/</loc>
     
     <lastmod>2026-12-17</lastmod>
@@ -929,7 +965,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2024/01/16/20240116-ctf-tools-archpr/</loc>
+    <loc>http://www.popsite.cn/2023/11/16/20231116-spring-boot-deploy/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -938,7 +974,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2024/01/12/20240112-ctf-tools-sqlmap/</loc>
+    <loc>http://www.popsite.cn/2023/11/21/20231121-springboot-config/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -947,7 +983,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2024/01/09/20240109-ctf-collection/</loc>
+    <loc>http://www.popsite.cn/2023/11/23/20231123-springboot-log4j2/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -956,7 +992,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2024/01/10/20240110-ctf-tools-xray/</loc>
+    <loc>http://www.popsite.cn/2023/12/21/20231221-goodbye-2023/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -992,42 +1028,6 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2023/11/16/20231116-spring-boot-deploy/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2023/11/21/20231121-springboot-config/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2023/12/21/20231221-goodbye-2023/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2023/11/23/20231123-springboot-log4j2/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>http://www.popsite.cn/2023/09/03/20230903-new-school-journey/</loc>
     
     <lastmod>2026-12-17</lastmod>
@@ -1046,7 +1046,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2023/08/07/20230807-zhu-chuan-qu/</loc>
+    <loc>http://www.popsite.cn/2023/08/23/20230823-donald-ervin-knuth/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -1055,7 +1055,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2023/08/23/20230823-donald-ervin-knuth/</loc>
+    <loc>http://www.popsite.cn/2023/08/07/20230807-zhu-chuan-qu/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -1118,15 +1118,6 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2023/05/30/20230530-bye-bye-basketball/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>http://www.popsite.cn/2023/04/12/20230412-draw-gps-path-with-python/</loc>
     
     <lastmod>2026-12-17</lastmod>
@@ -1145,7 +1136,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2023/04/29/20230429-build-windows-workspace/</loc>
+    <loc>http://www.popsite.cn/2023/04/25/20230425-more-question-about-change/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -1154,7 +1145,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2023/04/25/20230425-more-question-about-change/</loc>
+    <loc>http://www.popsite.cn/2023/04/29/20230429-build-windows-workspace/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -1172,7 +1163,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2023/04/04/20230404-weblogic-intro/</loc>
+    <loc>http://www.popsite.cn/2023/05/30/20230530-bye-bye-basketball/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -1190,16 +1181,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2023/03/19/20230319-spring-boot-starter/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2023/02/27/20230227-james-martin/</loc>
+    <loc>http://www.popsite.cn/2023/04/04/20230404-weblogic-intro/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -1217,7 +1199,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2022/12/27/20221227-learn-from-failure-of-aliyun/</loc>
+    <loc>http://www.popsite.cn/2023/02/27/20230227-james-martin/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -1226,7 +1208,16 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2023/01/28/20230128-edsger-wybe-dijkstra/</loc>
+    <loc>http://www.popsite.cn/2023/03/19/20230319-spring-boot-starter/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2022/12/27/20221227-learn-from-failure-of-aliyun/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -1253,7 +1244,25 @@
   </url>
   
   <url>
+    <loc>http://www.popsite.cn/2023/01/28/20230128-edsger-wybe-dijkstra/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>http://www.popsite.cn/2022/12/12/20221212-byebye-2022/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2022/11/14/20221114-dennis-ritchie/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -1280,15 +1289,6 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2022/11/14/20221114-dennis-ritchie/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>http://www.popsite.cn/2022/10/17/20221017-william-shockley/</loc>
     
     <lastmod>2026-12-17</lastmod>
@@ -1307,7 +1307,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2022/09/20/20220920-publish-hexo-theme/</loc>
+    <loc>http://www.popsite.cn/2022/08/11/20220811-linux-systemctl-service/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -1325,15 +1325,6 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2022/08/11/20220811-linux-systemctl-service/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>http://www.popsite.cn/2022/09/01/20220901-activemq-cluster-architecture/</loc>
     
     <lastmod>2026-12-17</lastmod>
@@ -1343,52 +1334,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2022/04/21/20220421-dns-resolve-seq/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2022/04/27/20220427-plot-multiline/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2022/05/24/20220524-change-advisory-board/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2022/06/01/20220601-compress-hexo-images-with-python/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2022/05/28/20220528-forget-mobaxterm-host-password/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2022/06/04/20220604-devlop-and-publish-python-package/</loc>
+    <loc>http://www.popsite.cn/2022/09/20/20220920-publish-hexo-theme/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -1398,6 +1344,15 @@
   
   <url>
     <loc>http://www.popsite.cn/2022/06/13/20220613-idv3-again/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2022/06/04/20220604-devlop-and-publish-python-package/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -1424,69 +1379,6 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2022/02/14/20220214-mac-wireless-driver/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2022/02/24/20220224-shell-function-with-hyphen/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2022/03/12/20220312-ctf-pwn-introduce/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2022/03/13/20220313-speedup-homebrew/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2022/03/11/20220311-ctf-again/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2022/03/06/20220306-change-github-verification-method/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2022/03/30/20220330-disable-macOS-startup/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>http://www.popsite.cn/2022/04/12/20220412-ccb-aiops/</loc>
     
     <lastmod>2026-12-17</lastmod>
@@ -1496,7 +1388,43 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2022/04/09/20220409-python-daemon/</loc>
+    <loc>http://www.popsite.cn/2022/04/27/20220427-plot-multiline/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2022/04/21/20220421-dns-resolve-seq/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2022/05/24/20220524-change-advisory-board/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2022/05/28/20220528-forget-mobaxterm-host-password/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2022/06/01/20220601-compress-hexo-images-with-python/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -1523,15 +1451,6 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2021/12/24/20211224-bye-bye-2021/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>http://www.popsite.cn/2021/12/16/20211216-what-does-sre-meaning/</loc>
     
     <lastmod>2026-12-17</lastmod>
@@ -1541,7 +1460,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2022/01/04/20220104-run-ansible-offline/</loc>
+    <loc>http://www.popsite.cn/2021/12/24/20211224-bye-bye-2021/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -1559,7 +1478,25 @@
   </url>
   
   <url>
+    <loc>http://www.popsite.cn/2022/01/04/20220104-run-ansible-offline/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>http://www.popsite.cn/2022/01/13/20220113-puppet-startup/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2022/01/30/20220131-linux-connection-limit/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -1577,7 +1514,70 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2022/01/30/20220131-linux-connection-limit/</loc>
+    <loc>http://www.popsite.cn/2022/02/14/20220214-mac-wireless-driver/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2022/02/24/20220224-shell-function-with-hyphen/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2022/03/06/20220306-change-github-verification-method/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2022/03/11/20220311-ctf-again/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2022/03/12/20220312-ctf-pwn-introduce/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2022/03/13/20220313-speedup-homebrew/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2022/03/30/20220330-disable-macOS-startup/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2022/04/09/20220409-python-daemon/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -1622,7 +1622,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2021/09/04/20210903-linux-count-file-shell/</loc>
+    <loc>http://www.popsite.cn/2021/09/07/20210907-kafka-basics-02/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -1631,7 +1631,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2021/09/07/20210907-kafka-basics-02/</loc>
+    <loc>http://www.popsite.cn/2021/09/04/20210903-linux-count-file-shell/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -1685,7 +1685,16 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2021/09/02/20210902-macos-catalina-parallelsdesktop-error/</loc>
+    <loc>http://www.popsite.cn/2021/08/16/20210816-build-your-body/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2021/08/21/20210821-redis-basis/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -1703,7 +1712,34 @@
   </url>
   
   <url>
+    <loc>http://www.popsite.cn/2021/09/02/20210902-macos-catalina-parallelsdesktop-error/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2021/07/04/20210706-ansible-startup/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>http://www.popsite.cn/2021/07/12/20210712-leetcode-battleships-in-a-board/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2021/07/09/20210709-ops-docs/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -1730,15 +1766,6 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2021/07/27/20210727-node-sass-problem/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>http://www.popsite.cn/2021/07/23/20210724-oop-design-pricipal/</loc>
     
     <lastmod>2026-12-17</lastmod>
@@ -1757,16 +1784,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2021/08/16/20210816-build-your-body/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2021/08/21/20210821-redis-basis/</loc>
+    <loc>http://www.popsite.cn/2021/07/27/20210727-node-sass-problem/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -1838,24 +1856,6 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2021/07/04/20210706-ansible-startup/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2021/07/09/20210709-ops-docs/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>http://www.popsite.cn/2021/06/17/20210617-virtualbox-network/</loc>
     
     <lastmod>2026-12-17</lastmod>
@@ -1874,7 +1874,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2021/06/02/20210602-get-ping-result/</loc>
+    <loc>http://www.popsite.cn/2021/06/04/20210605-how-to-use-awk-on-linux/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -1883,7 +1883,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2021/06/04/20210605-how-to-use-awk-on-linux/</loc>
+    <loc>http://www.popsite.cn/2021/06/02/20210602-get-ping-result/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -1901,15 +1901,6 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2021/05/20/20210520-apache-security/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>http://www.popsite.cn/2021/05/21/20210521-ops-tradeoff/</loc>
     
     <lastmod>2026-12-17</lastmod>
@@ -1919,7 +1910,25 @@
   </url>
   
   <url>
+    <loc>http://www.popsite.cn/2021/05/20/20210520-apache-security/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>http://www.popsite.cn/2021/05/24/20210524-file-transfer-methods/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2021/05/14/20210514-linux-security-tips/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -1946,7 +1955,16 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2021/05/14/20210514-linux-security-tips/</loc>
+    <loc>http://www.popsite.cn/2021/05/06/20210506-common-sql/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2021/05/08/20210508-multiple-vim-windows/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -1973,15 +1991,6 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2021/05/08/20210508-multiple-vim-windows/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>http://www.popsite.cn/2021/04/27/20210427-the-mythical-man-month/</loc>
     
     <lastmod>2026-12-17</lastmod>
@@ -2000,25 +2009,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2021/05/06/20210506-common-sql/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>http://www.popsite.cn/2021/04/12/20210413-linux-firmware-infomation/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2021/04/13/20210413-linux-shc-unshc/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -2036,15 +2027,6 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2021/04/15/20210415-intellectual-property/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>http://www.popsite.cn/2021/04/14/20210414-useful-oracle-sql/</loc>
     
     <lastmod>2026-12-17</lastmod>
@@ -2054,7 +2036,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2021/04/21/20210421-wget-tips/</loc>
+    <loc>http://www.popsite.cn/2021/04/15/20210415-intellectual-property/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -2072,7 +2054,25 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2021/04/07/20210407-linux-touch/</loc>
+    <loc>http://www.popsite.cn/2021/04/13/20210413-linux-shc-unshc/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2021/04/21/20210421-wget-tips/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2021/04/04/20210404-css-to-project/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -2099,7 +2099,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2021/04/04/20210404-css-to-project/</loc>
+    <loc>http://www.popsite.cn/2021/04/07/20210407-linux-touch/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -2117,6 +2117,15 @@
   </url>
   
   <url>
+    <loc>http://www.popsite.cn/2021/04/11/20210411-herman-goldstine/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>http://www.popsite.cn/2021/04/09/20210409-linux-cpu-commands/</loc>
     
     <lastmod>2026-12-17</lastmod>
@@ -2126,7 +2135,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2021/04/11/20210411-herman-goldstine/</loc>
+    <loc>http://www.popsite.cn/2021/04/01/20210401-vim-shortcut/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -2145,15 +2154,6 @@
   
   <url>
     <loc>http://www.popsite.cn/2021/04/01/20210401-flink-102-basic-concepts/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2021/04/01/20210401-vim-shortcut/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -2207,7 +2207,16 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2021/03/15/20210316-mac-android-simulator/</loc>
+    <loc>http://www.popsite.cn/2021/03/10/20210311-gnuplot-usage/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2021/03/09/20210309-load-data-file-to-mysql/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -2225,25 +2234,16 @@
   </url>
   
   <url>
+    <loc>http://www.popsite.cn/2021/03/15/20210316-mac-android-simulator/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>http://www.popsite.cn/2021/03/12/20210314-john-eckert/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2021/03/10/20210311-gnuplot-usage/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2021/03/09/20210309-load-data-file-to-mysql/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -2279,15 +2279,6 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2021/02/08/20210208-sass-notes/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>http://www.popsite.cn/2021/02/08/20210209-kubernetes-node/</loc>
     
     <lastmod>2026-12-17</lastmod>
@@ -2297,7 +2288,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2021/02/23/20210224-network-performance/</loc>
+    <loc>http://www.popsite.cn/2021/02/08/20210208-sass-notes/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -2316,6 +2307,15 @@
   
   <url>
     <loc>http://www.popsite.cn/2021/02/27/20210228-vannevar-bush/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2021/02/23/20210224-network-performance/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -2360,7 +2360,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2021/01/26/20210126-nmap-notes/</loc>
+    <loc>http://www.popsite.cn/2021/01/29/20210131-gordon-moore/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -2378,7 +2378,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2021/01/29/20210131-gordon-moore/</loc>
+    <loc>http://www.popsite.cn/2021/01/26/20210126-nmap-notes/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -2396,15 +2396,6 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2021/01/17/20210117-john-von-neumann/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>http://www.popsite.cn/2021/01/23/20210124-howard-aiken/</loc>
     
     <lastmod>2026-12-17</lastmod>
@@ -2414,7 +2405,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2021/01/09/20210109-turing/</loc>
+    <loc>http://www.popsite.cn/2021/01/17/20210117-john-von-neumann/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -2424,6 +2415,15 @@
   
   <url>
     <loc>http://www.popsite.cn/2021/01/06/20210106-dockerfile/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2021/01/09/20210109-turing/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -2468,15 +2468,6 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2020/12/08/20201208-tcpdump/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>http://www.popsite.cn/2020/12/09/20201209-git-faq/</loc>
     
     <lastmod>2026-12-17</lastmod>
@@ -2495,6 +2486,15 @@
   </url>
   
   <url>
+    <loc>http://www.popsite.cn/2020/12/08/20201208-tcpdump/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>http://www.popsite.cn/2020/12/03/20201203-system-disaster/</loc>
     
     <lastmod>2026-12-17</lastmod>
@@ -2504,7 +2504,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2020/11/03/20201103-quick-sort-algorithm/</loc>
+    <loc>http://www.popsite.cn/2020/11/24/20201124-flex-layout/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -2514,6 +2514,15 @@
   
   <url>
     <loc>http://www.popsite.cn/2020/11/02/20201101-move-cursor-quick-in-bash/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2020/11/03/20201103-quick-sort-algorithm/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -2540,15 +2549,6 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2020/11/24/20201124-flex-layout/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>http://www.popsite.cn/2020/10/30/20201024-use-sed-replace-text/</loc>
     
     <lastmod>2026-12-17</lastmod>
@@ -2558,7 +2558,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2020/10/24/20201017-commands-to-domain/</loc>
+    <loc>http://www.popsite.cn/2020/10/16/20201016-kubernetes-articles/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -2567,7 +2567,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2020/10/16/20201016-kubernetes-articles/</loc>
+    <loc>http://www.popsite.cn/2020/10/24/20201017-commands-to-domain/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -2612,6 +2612,15 @@
   </url>
   
   <url>
+    <loc>http://www.popsite.cn/2020/07/22/20200722-shell-quick-start/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>http://www.popsite.cn/2020/06/23/20200623-homebrew-introduction/</loc>
     
     <lastmod>2026-12-17</lastmod>
@@ -2622,15 +2631,6 @@
   
   <url>
     <loc>http://www.popsite.cn/2020/06/29/20200701-file-management-best-practice/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2020/07/22/20200722-shell-quick-start/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -2702,15 +2702,6 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2020/06/01/20200530-chrome/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>http://www.popsite.cn/2020/05/28/20200520-nginx-configuration/</loc>
     
     <lastmod>2026-12-17</lastmod>
@@ -2720,7 +2711,16 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2020/04/23/20200423-puppet-introduce/</loc>
+    <loc>http://www.popsite.cn/2020/06/01/20200530-chrome/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2020/03/29/20200326-google-adsense-error/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -2738,7 +2738,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2020/03/29/20200326-google-adsense-error/</loc>
+    <loc>http://www.popsite.cn/2020/04/23/20200423-puppet-introduce/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -2819,6 +2819,15 @@
   </url>
   
   <url>
+    <loc>http://www.popsite.cn/2018/10/23/20181023-kubernetes-service/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>http://www.popsite.cn/2019/03/06/20190306-linux-shell-run-as-root/</loc>
     
     <lastmod>2026-12-17</lastmod>
@@ -2855,7 +2864,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2018/10/09/20181009-taints-and-tolerations/</loc>
+    <loc>http://www.popsite.cn/2018/09/14/20180914-go-introduce/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -2873,6 +2882,15 @@
   </url>
   
   <url>
+    <loc>http://www.popsite.cn/2018/10/09/20181009-taints-and-tolerations/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>http://www.popsite.cn/2018/09/26/20180926-kubernetes-all-controllers/</loc>
     
     <lastmod>2026-12-17</lastmod>
@@ -2882,34 +2900,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2018/10/23/20181023-kubernetes-service/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2018/09/14/20180914-go-introduce/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>http://www.popsite.cn/2018/09/10/20180910-deploy-elk-and-collect-logs-via-filebeat/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2018/08/23/20180823-kubernetes-container-probe/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -2945,6 +2936,24 @@
   </url>
   
   <url>
+    <loc>http://www.popsite.cn/2018/08/20/20180820-kubernetes-coredns/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2018/08/23/20180823-kubernetes-container-probe/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>http://www.popsite.cn/2018/08/02/20180803-kubernetes-statefulset/</loc>
     
     <lastmod>2026-12-17</lastmod>
@@ -2963,7 +2972,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2018/08/20/20180820-kubernetes-coredns/</loc>
+    <loc>http://www.popsite.cn/2018/07/24/20180724-kubeadm-install-kubernetes/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -2973,15 +2982,6 @@
   
   <url>
     <loc>http://www.popsite.cn/2018/07/19/20180719-install-k8s-offline/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2018/07/24/20180724-kubeadm-install-kubernetes/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -3089,6 +3089,15 @@
   </url>
   
   <url>
+    <loc>http://www.popsite.cn/2018/05/28/20180528-tomcat-memory-set/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>http://www.popsite.cn/2018/05/08/20180508-maven-tutorial/</loc>
     
     <lastmod>2026-12-17</lastmod>
@@ -3107,16 +3116,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2018/05/28/20180528-tomcat-memory-set/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2018/04/21/20180421-sre-reading-tips/</loc>
+    <loc>http://www.popsite.cn/2018/05/08/20180508-jenkins-quick-start/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -3134,7 +3134,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2018/05/08/20180508-jenkins-quick-start/</loc>
+    <loc>http://www.popsite.cn/2018/04/21/20180421-sre-reading-tips/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -3170,42 +3170,6 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2018/02/05/20180205-pandas-introduce-2/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2018/03/16/20180316-prometheus-introduce/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2018/02/06/20180206-pandas-delete-data/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2018/03/08/20180308-bst-leetcode/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>http://www.popsite.cn/2018/01/17/20180117-ip-and-cidr/</loc>
     
     <lastmod>2026-12-17</lastmod>
@@ -3233,7 +3197,43 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2017/12/11/20171211-error-caused-by-bom/</loc>
+    <loc>http://www.popsite.cn/2018/02/05/20180205-pandas-introduce-2/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2018/03/08/20180308-bst-leetcode/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2018/02/06/20180206-pandas-delete-data/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2018/03/16/20180316-prometheus-introduce/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2017/12/14/20171214-python-get-binary-number/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -3260,15 +3260,6 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2017/12/14/20171214-python-get-binary-number/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>http://www.popsite.cn/2017/12/26/20171226-ipython-introduce/</loc>
     
     <lastmod>2026-12-17</lastmod>
@@ -3279,6 +3270,15 @@
   
   <url>
     <loc>http://www.popsite.cn/2017/12/04/20171204-svn-commit/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2017/12/11/20171211-error-caused-by-bom/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -3314,15 +3314,6 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2017/09/28/20170928-tomcat-and-eclipse/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>http://www.popsite.cn/2017/09/27/20170927-curl-command-for-elasticsearch/</loc>
     
     <lastmod>2026-12-17</lastmod>
@@ -3332,7 +3323,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2017/09/06/20170906-jquery-attr/</loc>
+    <loc>http://www.popsite.cn/2017/09/28/20170928-tomcat-and-eclipse/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -3341,25 +3332,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2017/08/19/20170819-install-logstash-plugin-offline/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2017/08/18/20170818-change-openjdk-to-oraclejdk/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2017/08/24/20170824-elk-dynamic-templates/</loc>
+    <loc>http://www.popsite.cn/2017/08/26/20170826-mysql-data-to-elasticsearch/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -3377,7 +3350,34 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2017/08/26/20170826-mysql-data-to-elasticsearch/</loc>
+    <loc>http://www.popsite.cn/2017/09/06/20170906-jquery-attr/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2017/08/18/20170818-change-openjdk-to-oraclejdk/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2017/08/19/20170819-install-logstash-plugin-offline/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2017/08/24/20170824-elk-dynamic-templates/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -3449,6 +3449,15 @@
   </url>
   
   <url>
+    <loc>http://www.popsite.cn/2017/07/13/20170713-php-composer/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>http://www.popsite.cn/2017/07/12/20170712-php-namespace/</loc>
     
     <lastmod>2026-12-17</lastmod>
@@ -3467,7 +3476,16 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2017/07/13/20170713-php-composer/</loc>
+    <loc>http://www.popsite.cn/2017/05/23/20170523-phpexcel-out-of-memory/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2017/05/22/20170522-mysql-date-functions/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -3486,6 +3504,15 @@
   
   <url>
     <loc>http://www.popsite.cn/2017/07/11/20170711-tomcat-oom/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2017/05/26/20170526-list-domain-machines/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -3521,33 +3548,6 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2017/05/22/20170522-mysql-date-functions/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2017/05/26/20170526-list-domain-machines/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2017/05/23/20170523-phpexcel-out-of-memory/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>http://www.popsite.cn/2017/04/05/20170405-mysql-sql-mode/</loc>
     
     <lastmod>2026-12-17</lastmod>
@@ -3575,6 +3575,15 @@
   </url>
   
   <url>
+    <loc>http://www.popsite.cn/2017/03/27/20170327-python3-tutorial-2/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>http://www.popsite.cn/2017/03/22/20170322-python3-tutorial-1/</loc>
     
     <lastmod>2026-12-17</lastmod>
@@ -3593,7 +3602,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2017/03/27/20170327-python3-tutorial-2/</loc>
+    <loc>http://www.popsite.cn/2017/02/21/20170221-favicon-introduce/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -3603,15 +3612,6 @@
   
   <url>
     <loc>http://www.popsite.cn/2017/03/14/20170314-rsync-introduce/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2017/02/21/20170221-favicon-introduce/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -3638,15 +3638,6 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2017/02/17/20170217-diff-and-patch/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>http://www.popsite.cn/2016/12/09/20161209-hexo-and-github-pages/</loc>
     
     <lastmod>2026-12-17</lastmod>
@@ -3656,7 +3647,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2016/08/04/20160804-php-regex-get-url/</loc>
+    <loc>http://www.popsite.cn/2017/02/17/20170217-diff-and-patch/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -3674,7 +3665,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2016/08/28/20160828-reading-initial-communication-packet/</loc>
+    <loc>http://www.popsite.cn/2016/08/04/20160804-php-regex-get-url/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -3692,7 +3683,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2016/09/12/20160912-slash-in-crontab/</loc>
+    <loc>http://www.popsite.cn/2016/08/28/20160828-reading-initial-communication-packet/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -3702,6 +3693,15 @@
   
   <url>
     <loc>http://www.popsite.cn/2016/09/13/20160913-fusioncharts-display-process/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2016/09/12/20160912-slash-in-crontab/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -3800,7 +3800,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2014/03/10/20140310-reset-oracle-password/</loc>
+    <loc>http://www.popsite.cn/2014/04/30/20140430-ios-develop/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -3809,7 +3809,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2014/04/30/20140430-ios-develop/</loc>
+    <loc>http://www.popsite.cn/2014/03/10/20140310-reset-oracle-password/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -3827,15 +3827,6 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2013/11/30/20131130-prototype-with-omnigraffle/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>http://www.popsite.cn/2013/10/10/20131010-dede-cms-update/</loc>
     
     <lastmod>2026-12-17</lastmod>
@@ -3845,7 +3836,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2013/07/07/20130707-disable-webviewbounce/</loc>
+    <loc>http://www.popsite.cn/2013/11/30/20131130-prototype-with-omnigraffle/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -3864,6 +3855,15 @@
   
   <url>
     <loc>http://www.popsite.cn/2013/09/12/20130912-iis7-php-mysql/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2013/07/07/20130707-disable-webviewbounce/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -3917,7 +3917,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2013/04/20/20130420-ios-app-develop/</loc>
+    <loc>http://www.popsite.cn/2013/04/18/20130418-app-stats/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -3926,7 +3926,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2013/04/18/20130418-app-stats/</loc>
+    <loc>http://www.popsite.cn/2013/04/20/20130420-ios-app-develop/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -3945,6 +3945,24 @@
   
   <url>
     <loc>http://www.popsite.cn/2013/03/09/20130309-yeoman/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2012/12/11/20121211-javascript-mobile-framework/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2012/12/15/20121215-about-colors/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -3989,24 +4007,6 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2012/12/11/20121211-javascript-mobile-framework/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2012/12/15/20121215-about-colors/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>http://www.popsite.cn/2012/09/29/20120929-oracle-notes/</loc>
     
     <lastmod>2026-12-17</lastmod>
@@ -4034,7 +4034,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2012/07/23/20120723-css3-transition/</loc>
+    <loc>http://www.popsite.cn/2012/07/06/20120706-set-centos-proxy/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -4044,6 +4044,24 @@
   
   <url>
     <loc>http://www.popsite.cn/2012/07/26/20120726-locale-detail/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2012/07/23/20120723-css3-transition/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2012/07/05/20120705-width-auto-in-ie6/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -4079,16 +4097,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2012/07/06/20120706-set-centos-proxy/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2012/07/05/20120705-width-auto-in-ie6/</loc>
+    <loc>http://www.popsite.cn/2012/06/13/20120613-extend-codeigniter/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -4098,15 +4107,6 @@
   
   <url>
     <loc>http://www.popsite.cn/2012/06/24/20120624-install-wget-under-mac/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2012/06/13/20120613-extend-codeigniter/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -4142,7 +4142,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2012/05/18/20120518-prime-number-program/</loc>
+    <loc>http://www.popsite.cn/2012/05/22/20120522-ipcs/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -4151,7 +4151,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2012/05/22/20120522-ipcs/</loc>
+    <loc>http://www.popsite.cn/2012/05/18/20120518-prime-number-program/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -4214,6 +4214,15 @@
   </url>
   
   <url>
+    <loc>http://www.popsite.cn/2012/04/01/20120401-weblogic-introduce/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>http://www.popsite.cn/2012/02/25/20120225-yum-segmentation-fault/</loc>
     
     <lastmod>2026-12-17</lastmod>
@@ -4224,15 +4233,6 @@
   
   <url>
     <loc>http://www.popsite.cn/2012/03/14/20120314-smtp-command/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2012/04/01/20120401-weblogic-introduce/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -4268,7 +4268,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2011/12/29/20111229-short-url-algrithm/</loc>
+    <loc>http://www.popsite.cn/2012/01/07/20120107-codeigniter-tips/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -4277,7 +4277,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2012/01/07/20120107-codeigniter-tips/</loc>
+    <loc>http://www.popsite.cn/2011/12/29/20111229-short-url-algrithm/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -4358,6 +4358,24 @@
   </url>
   
   <url>
+    <loc>http://www.popsite.cn/2011/11/10/20111110-php-upload-security/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2011/11/14/20111114-gunpgp-mail/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>http://www.popsite.cn/2011/10/16/20111016-compile-xampp-apc/</loc>
     
     <lastmod>2026-12-17</lastmod>
@@ -4412,16 +4430,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2011/11/14/20111114-gunpgp-mail/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2011/11/10/20111110-php-upload-security/</loc>
+    <loc>http://www.popsite.cn/2011/08/22/20110822-http-cache/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -4448,70 +4457,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2011/08/22/20110822-http-cache/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2011/08/18/20110818-gearman/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2011/08/17/20110817-install-boost/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2011/08/13/20110813-php-functions/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2011/07/29/20110729-improve-sql-performance/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2011/07/28/20110728-install-memcacheq/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>http://www.popsite.cn/2021/03/19/20110730-math-round-in-javascript/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2020/11/04/20110729-install-apk-in-command-line/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -4538,6 +4484,69 @@
   </url>
   
   <url>
+    <loc>http://www.popsite.cn/2011/08/17/20110817-install-boost/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2011/08/13/20110813-php-functions/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2011/08/18/20110818-gearman/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2011/07/28/20110728-install-memcacheq/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2011/07/29/20110729-improve-sql-performance/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2020/11/04/20110729-install-apk-in-command-line/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2011/07/25/20110725-ab-test/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>http://www.popsite.cn/2011/07/27/20110727-install-android-simulator/</loc>
     
     <lastmod>2026-12-17</lastmod>
@@ -4547,7 +4556,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2011/05/23/20110523-rfc2616/</loc>
+    <loc>http://www.popsite.cn/2011/05/13/20110513-apache-log/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -4556,7 +4565,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2011/06/01/20110601-compile-imap/</loc>
+    <loc>http://www.popsite.cn/2011/05/13/20110513-phpize/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -4574,7 +4583,16 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2011/06/30/20110630-php-redis-client/</loc>
+    <loc>http://www.popsite.cn/2011/06/01/20110601-compile-imap/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2011/05/23/20110523-rfc2616/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -4584,6 +4602,24 @@
   
   <url>
     <loc>http://www.popsite.cn/2011/06/23/20110624-mac-shortcut/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2011/06/30/20110630-php-redis-client/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2011/07/22/20110722-load-data-infile/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -4602,24 +4638,6 @@
   
   <url>
     <loc>http://www.popsite.cn/2011/07/09/20110709-wget/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2011/07/25/20110725-ab-test/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2011/07/22/20110722-load-data-infile/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -4655,43 +4673,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2011/05/13/20110513-apache-log/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2011/05/13/20110513-phpize/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2011/02/14/20110214-cacti-data-structure/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>http://www.popsite.cn/2011/02/25/20110225-analog/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2011/03/18/20110318-memcache/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -4709,7 +4691,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2010/12/23/20101223-excel-vba/</loc>
+    <loc>http://www.popsite.cn/2011/03/18/20110318-memcache/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -4718,7 +4700,16 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2011/01/14/20110114-php-rrdtool/</loc>
+    <loc>http://www.popsite.cn/2011/02/14/20110214-cacti-data-structure/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2010/12/23/20101223-excel-vba/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -4736,16 +4727,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2010/12/03/20101203-awstats/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2010/12/17/20101217-modify-cacti-rrd/</loc>
+    <loc>http://www.popsite.cn/2011/01/14/20110114-php-rrdtool/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -4781,7 +4763,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2010/09/10/20100910-apache-log-analyze/</loc>
+    <loc>http://www.popsite.cn/2010/12/17/20101217-modify-cacti-rrd/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -4790,7 +4772,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2010/09/30/20100930-linux-blog-tools/</loc>
+    <loc>http://www.popsite.cn/2010/12/03/20101203-awstats/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -4817,7 +4799,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2010/09/04/20100904-ckeditor-instance/</loc>
+    <loc>http://www.popsite.cn/2010/09/10/20100910-apache-log-analyze/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -4826,16 +4808,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2010/08/30/20100831-geo-location/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2010/09/07/20100907-php-log-tools/</loc>
+    <loc>http://www.popsite.cn/2010/09/30/20100930-linux-blog-tools/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -4853,7 +4826,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2010/08/16/20100816-graphicsmagick/</loc>
+    <loc>http://www.popsite.cn/2010/08/30/20100831-geo-location/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -4862,7 +4835,25 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2010/07/12/20100712-restfull-application/</loc>
+    <loc>http://www.popsite.cn/2010/09/04/20100904-ckeditor-instance/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2010/09/07/20100907-php-log-tools/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2010/08/16/20100816-graphicsmagick/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -4880,7 +4871,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2010/08/03/20100804-facebook-image-storage/</loc>
+    <loc>http://www.popsite.cn/2010/07/12/20100712-restfull-application/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -4889,7 +4880,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2010/08/14/20100814-time-test/</loc>
+    <loc>http://www.popsite.cn/2010/08/03/20100804-facebook-image-storage/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -4907,7 +4898,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2010/07/12/20100712-ajax-and-rest/</loc>
+    <loc>http://www.popsite.cn/2010/08/14/20100814-time-test/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -4916,7 +4907,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2010/06/29/20100629-svn-tips/</loc>
+    <loc>http://www.popsite.cn/2010/07/12/20100712-ajax-and-rest/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -4934,7 +4925,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2010/06/14/20100614-design-reading/</loc>
+    <loc>http://www.popsite.cn/2010/06/29/20100629-svn-tips/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -4943,7 +4934,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2010/05/27/20100527-virtualbox-network/</loc>
+    <loc>http://www.popsite.cn/2010/06/14/20100614-design-reading/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -4970,16 +4961,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2010/05/12/20100512-google-homepage/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2010/05/23/20100523-location-query/</loc>
+    <loc>http://www.popsite.cn/2010/05/27/20100527-virtualbox-network/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -4997,7 +4979,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2010/01/26/20100126-yui-grids/</loc>
+    <loc>http://www.popsite.cn/2010/05/12/20100512-google-homepage/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -5006,61 +4988,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2010/01/25/20100125-css3-transition/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2010/02/05/20100205-charset/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2010/02/21/20100221-mapabc/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2010/02/06/20100206-php-timezone/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2010/02/07/20100207-yui3-overlay/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2010/02/24/20100224-css-property/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2010/03/09/20100309-resin/</loc>
+    <loc>http://www.popsite.cn/2010/05/23/20100523-location-query/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -5105,7 +5033,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2009/12/29/20091229-install-two-version-mysql/</loc>
+    <loc>http://www.popsite.cn/2010/01/25/20100125-css3-transition/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -5114,7 +5042,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2009/12/28/20091228-compile-install-lamp/</loc>
+    <loc>http://www.popsite.cn/2010/01/26/20100126-yui-grids/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -5123,7 +5051,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2010/01/07/20100107-set-dvd-as-yum/</loc>
+    <loc>http://www.popsite.cn/2010/02/05/20100205-charset/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -5132,7 +5060,43 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2010/01/08/20100109-redesign-logs/</loc>
+    <loc>http://www.popsite.cn/2010/02/06/20100206-php-timezone/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2010/02/07/20100207-yui3-overlay/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2010/02/21/20100221-mapabc/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2010/02/24/20100224-css-property/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2010/03/09/20100309-resin/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -5186,6 +5150,42 @@
   </url>
   
   <url>
+    <loc>http://www.popsite.cn/2009/12/28/20091228-compile-install-lamp/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2010/01/07/20100107-set-dvd-as-yum/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2010/01/08/20100109-redesign-logs/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2009/12/29/20091229-install-two-version-mysql/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>http://www.popsite.cn/2009/12/02/20091202-silverlight/</loc>
     
     <lastmod>2026-12-17</lastmod>
@@ -5213,15 +5213,6 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2009/11/18/20091118-fedora12/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>http://www.popsite.cn/2009/11/24/20091124-axure-tab/</loc>
     
     <lastmod>2026-12-17</lastmod>
@@ -5231,7 +5222,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2009/09/22/20090922-fedora-lampp/</loc>
+    <loc>http://www.popsite.cn/2009/11/18/20091118-fedora12/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -5258,7 +5249,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2009/10/29/20091029-linux-backup-data/</loc>
+    <loc>http://www.popsite.cn/2009/09/22/20090922-fedora-lampp/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -5276,7 +5267,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2009/09/20/20090920-fedora-lampp/</loc>
+    <loc>http://www.popsite.cn/2009/10/29/20091029-linux-backup-data/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -5294,88 +5285,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2009/05/12/20090512-firebug-console-tab/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2009/05/23/20090523-firebug-command-line/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2009/05/21/20090521-jsonp/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2009/06/02/20090602-think-about-framework/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2009/06/30/20090630-firefox-3.5/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2009/07/04/20090704-php-enter/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2009/07/14/20090714-revolution-issue/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2009/07/21/20090721-rsync/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2009/07/10/20090710-why-we-love-javascript/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2009/07/29/20090729-fedora-zend-studio/</loc>
+    <loc>http://www.popsite.cn/2009/09/20/20090920-fedora-lampp/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -5385,15 +5295,6 @@
   
   <url>
     <loc>http://www.popsite.cn/2009/08/01/20090801-php-session/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2009/07/26/20090726-shock-to-publish/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -5447,7 +5348,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2009/09/14/20090914-blog-homepage/</loc>
+    <loc>http://www.popsite.cn/2009/09/13/20090913-php-to-iis/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -5456,7 +5357,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2009/09/13/20090913-php-to-iis/</loc>
+    <loc>http://www.popsite.cn/2009/09/14/20090914-blog-homepage/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -5474,7 +5375,106 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2009/03/18/20090318-bread-menu/</loc>
+    <loc>http://www.popsite.cn/2009/05/12/20090512-firebug-console-tab/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2009/05/21/20090521-jsonp/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2009/05/23/20090523-firebug-command-line/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2009/06/02/20090602-think-about-framework/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2009/06/30/20090630-firefox-3.5/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2009/07/04/20090704-php-enter/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2009/07/10/20090710-why-we-love-javascript/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2009/07/14/20090714-revolution-issue/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2009/07/21/20090721-rsync/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2009/07/26/20090726-shock-to-publish/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2009/07/29/20090729-fedora-zend-studio/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2009/05/01/20090501-web-design-tips/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -5484,6 +5484,15 @@
   
   <url>
     <loc>http://www.popsite.cn/2009/03/18/20090318-php-singlton/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2009/03/18/20090318-bread-menu/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -5519,15 +5528,6 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2009/04/25/20090425-cross-compile/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>http://www.popsite.cn/2009/04/22/20090422-crontab/</loc>
     
     <lastmod>2026-12-17</lastmod>
@@ -5537,7 +5537,106 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2009/05/01/20090501-web-design-tips/</loc>
+    <loc>http://www.popsite.cn/2009/04/25/20090425-cross-compile/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2008/12/30/20081230-this-keyword/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2009/01/07/20090107-php-des/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2009/01/19/20090119-apache-virtual-machine/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2009/01/19/20090119-vim-tips/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2009/02/16/20090216-invalid-js/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2009/02/03/20090203-apache-charset/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2009/03/04/20090304-about-rss/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2009/03/06/20090306-what-is-rfc/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2009/03/12/20090312-php-network-getaddress/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2009/03/14/20090314-chrome-css/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2008/09/09/20080909-javascript-design-pattern-1/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -5564,15 +5663,6 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2008/09/16/20080916-cloud-compute/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>http://www.popsite.cn/2008/09/18/20080918-aptana-crack/</loc>
     
     <lastmod>2026-12-17</lastmod>
@@ -5591,7 +5681,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2008/09/21/20080921-vimperator/</loc>
+    <loc>http://www.popsite.cn/2008/09/16/20080916-cloud-compute/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -5600,7 +5690,7 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/2008/09/23/20080923-javascript-singleton/</loc>
+    <loc>http://www.popsite.cn/2008/09/21/20080921-vimperator/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -5628,6 +5718,15 @@
   
   <url>
     <loc>http://www.popsite.cn/2008/10/20/20081020-call-function/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://www.popsite.cn/2008/09/23/20080923-javascript-singleton/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -5709,105 +5808,6 @@
   
   <url>
     <loc>http://www.popsite.cn/2008/12/23/20081223-ie-unspport-error/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2009/01/07/20090107-php-des/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2009/01/19/20090119-apache-virtual-machine/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2009/01/19/20090119-vim-tips/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2009/02/03/20090203-apache-charset/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2008/12/30/20081230-this-keyword/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2009/02/16/20090216-invalid-js/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2009/03/04/20090304-about-rss/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2009/03/06/20090306-what-is-rfc/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2009/03/12/20090312-php-network-getaddress/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2009/03/14/20090314-chrome-css/</loc>
-    
-    <lastmod>2026-12-17</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://www.popsite.cn/2008/09/09/20080909-javascript-design-pattern-1/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -5957,14 +5957,14 @@
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/tags/shell/</loc>
+    <loc>http://www.popsite.cn/tags/Zsh/</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>http://www.popsite.cn/tags/Zsh/</loc>
+    <loc>http://www.popsite.cn/tags/shell/</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
