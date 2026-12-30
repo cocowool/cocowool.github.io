@@ -856,24 +856,41 @@ button {
 .social {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
+  gap: 10px;
   justify-content: center;
   margin-top: 18px;
 }
 .social a {
-  padding: 6px 13px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   border: 1px solid var(--line);
-  border-radius: 8px;
-  font-size: 13px;
-  line-height: 1.5;
+  border-radius: 10px;
   color: var(--ink-2);
-  letter-spacing: 0.3px;
-  transition: all 0.18s ease;
+  transition: color 0.18s ease, border-color 0.18s ease, background 0.18s ease, transform 0.18s ease;
 }
 .social a:hover {
   border-color: var(--accent-soft);
   color: var(--accent);
   background: var(--accent-wash);
+  transform: translateY(-2px);
+}
+.social .social-icon {
+  width: 38px;
+  height: 38px;
+  padding: 0;
+}
+.social .social-icon svg {
+  display: block;
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
+}
+.social .social-text {
+  padding: 6px 13px;
+  font-size: 13px;
+  line-height: 1.5;
+  letter-spacing: 0.3px;
 }
 
 /* ------------------------------------------------------------ 广告位 --- */
@@ -2278,7 +2295,14 @@ button {
   .page-hero h1 {
     font-size: 26px;
   }
-  .social a {
+  .social {
+    gap: 8px;
+  }
+  .social .social-icon {
+    width: 34px;
+    height: 34px;
+  }
+  .social .social-text {
     padding: 5px 10px;
     font-size: 12.5px;
   }
