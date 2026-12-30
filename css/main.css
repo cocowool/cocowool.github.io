@@ -1650,6 +1650,12 @@ button {
   color: var(--ink-2);
   line-height: 1.8;
 }
+.prose > table thead th + th {
+  border-left: 1px solid var(--line);
+}
+.prose > table tbody td + td {
+  border-left: 1px solid var(--line-soft);
+}
 .prose > table tbody tr:nth-child(even) td {
   background: rgba(248, 244, 236, 0.55);
 }
