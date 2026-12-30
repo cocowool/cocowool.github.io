@@ -239,6 +239,11 @@
     line-height: 1.8;
   }
 
+  // 列与列之间的竖向分割线：只给第 2 列起加左边框，首列不留线、末列不与外框重线。
+  // 表头用 --line（稍深）压住列边界，数据行用 --line-soft 保持轻雅。
+  > table thead th + th { border-left: 1px solid var(--line); }
+  > table tbody td + td { border-left: 1px solid var(--line-soft); }
+
   > table tbody tr:nth-child(even) td { background: rgba(248, 244, 236, .55); }
   > table tbody tr:last-child td { border-bottom: 0; }
   > table tbody tr:hover td { background: var(--accent-wash); }
