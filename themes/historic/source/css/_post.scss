@@ -204,19 +204,26 @@
   }
 
   // ------------------------------------------------------------- 表格 ---
-  table {
-    width: 100%;
-    margin: 30px 0;
-    border-collapse: collapse;
-    font-size: 15px;
+  // 用 > 限定为正文直接子表格，避免样式渗进代码高亮的 figure.highlight > table。
+  // 白底卡片 + 细边框与米色正文拉开层次；整体居中、单元格文字居中。
+  > table {
     display: block;
+    width: fit-content;
+    max-width: 100%;
+    margin: 32px auto;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    background: var(--card);
+    border-collapse: collapse;
     overflow-x: auto;
+    font-size: 15px;
     white-space: nowrap;
   }
 
-  thead th {
-    text-align: left;
-    padding: 11px 16px;
+  > table thead th {
+    text-align: center;
+    padding: 12px 20px;
     background: var(--code-bg);
     border-bottom: 1px solid var(--line);
     font-weight: 700;
@@ -224,14 +231,17 @@
     color: var(--ink);
   }
 
-  tbody td {
-    padding: 11px 16px;
+  > table tbody td {
+    text-align: center;
+    padding: 11px 20px;
     border-bottom: 1px solid var(--line-soft);
     color: var(--ink-2);
     line-height: 1.8;
   }
 
-  tbody tr:hover td { background: rgba(255, 255, 255, .7); }
+  > table tbody tr:nth-child(even) td { background: rgba(248, 244, 236, .55); }
+  > table tbody tr:last-child td { border-bottom: 0; }
+  > table tbody tr:hover td { background: var(--accent-wash); }
 
   // ------------------------------------------------------------- 代码 ---
   // 长内容处理约定：
