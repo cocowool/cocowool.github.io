@@ -247,7 +247,9 @@
   .post h1 { font-size: 23px; }
   .page-hero h1 { font-size: 26px; }
 
-  .social a { padding: 5px 10px; font-size: 12.5px; }
+  .social { gap: 8px; }
+  .social .social-icon { width: 34px; height: 34px; }
+  .social .social-text { padding: 5px 10px; font-size: 12.5px; }
 
   .side-card .qr { width: 132px; height: 132px; }
 }
