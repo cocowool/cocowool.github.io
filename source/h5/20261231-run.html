@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>2026 · 你跑过的路</title>
+<style>
+  :root{
+    --paper:#faf6ef;--paper2:#f2eadf;--ink:#1d2b38;--ink2:#4a5a68;
+    --track:#c45c3e;--track-soft:#e9c7b8;--dawn:#d59a4a;--pine:#3c6b5b;
+    --line:#e2d8c8;--card:#fffdf9;
+    --serif:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+    --sans:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);line-height:1.9;overflow-x:hidden}
+  body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.45;
+    background:radial-gradient(ellipse 90% 45% at 50% -5%,#f6e3c8 0%,transparent 70%),
+               radial-gradient(ellipse 60% 40% at 90% 95%,#e9eee8 0%,transparent 70%)}
+  .grain{position:fixed;inset:0;pointer-events:none;z-index:1;opacity:.03;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)'/%3E%3C/svg%3E")}
+  .wrap{position:relative;z-index:2;max-width:720px;margin:0 auto;padding:0 22px 130px}
+
+  /* 封面 */
+  .cover{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:54px 18px 40px}
+  .eyebrow{font:12px/1 var(--sans);letter-spacing:.4em;color:var(--track);margin-bottom:24px}
+  .cover svg{width:min(320px,84vw);height:auto;display:block;margin-bottom:2px}
+  .cover svg .dash{stroke-dasharray:900;stroke-dashoffset:900;transition:stroke-dashoffset 2.6s cubic-bezier(.25,.6,.3,1)}
+  .cover.go svg .dash{stroke-dashoffset:0}
+  .cover h1{font-size:clamp(30px,8vw,46px);font-weight:400;letter-spacing:.06em;margin:14px 0 8px;color:var(--ink)}
+  .cover h1 em{font-style:normal;color:var(--track)}
+  .cover .sub{font:13px/1.9 var(--sans);color:var(--ink2);letter-spacing:.08em;margin-bottom:34px}
+  .big{font:300 clamp(54px,14vw,84px)/1 Georgia,var(--serif);color:var(--track);letter-spacing:.01em}
+  .big small{font:14px/1 var(--sans);color:var(--ink2);letter-spacing:.18em;margin-left:8px}
+  .btn{border:1px solid var(--track);background:transparent;color:var(--track);font:13px/1 var(--sans);
+    letter-spacing:.18em;padding:14px 30px;border-radius:30px;cursor:pointer;transition:.35s;margin-top:36px}
+  .btn:hover,.btn:active{background:var(--track);color:#fff}
+  .scroll-hint{font:11px/1 var(--sans);letter-spacing:.25em;color:#a08e7d;margin-top:24px}
+
+  /* 通用章节 */
+  section{padding:74px 0 12px}
+  .chapter{display:flex;align-items:center;gap:14px;margin-bottom:26px}
+  .chapter .no{font:12px/1 var(--sans);letter-spacing:.2em;color:#fff;background:var(--track);
+    width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex:none}
+  .chapter h2{font-size:23px;font-weight:400;letter-spacing:.06em;margin:0}
+  .chapter::after{content:"";height:1px;flex:1;background:var(--line)}
+  .lead{color:var(--ink2);font-size:15px;margin:0 0 24px}
+
+  /* 数字 */
+  .kpis{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-bottom:30px}
+  .kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 16px;position:relative;overflow:hidden}
+  .kpi::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--track-soft)}
+  .kpi:nth-child(even)::before{background:var(--pine)}
+  .kpi .v{font:300 30px/1.25 Georgia,var(--serif);color:var(--ink)}
+  .kpi .v span{font:13px/1 var(--sans);color:var(--ink2);margin-left:4px}
+  .kpi .l{font:11px/1.6 var(--sans);color:var(--ink2);letter-spacing:.08em;margin-top:6px}
+
+  /* 开箱 */
+  .unbox{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 22px 20px}
+  .unbox .ut{font:12px/1 var(--sans);letter-spacing:.14em;color:var(--pine);margin-bottom:14px}
+  .unbox ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+  .unbox li{font-size:14px;color:var(--ink2);display:flex;gap:10px;align-items:flex-start;line-height:1.75}
+  .unbox li .k{font:11px/1.9 var(--sans);color:#fff;background:var(--pine);border-radius:4px;padding:1px 7px;flex:none;margin-top:3px;white-space:nowrap}
+  .unbox .q{font-size:14.5px;color:var(--ink);border-left:2px solid var(--track);padding-left:14px;margin:18px 0 14px}
+  .toggle{border:1px solid var(--pine);background:transparent;color:var(--pine);font:12px/1 var(--sans);letter-spacing:.08em;padding:10px 16px;border-radius:20px;cursor:pointer;transition:.25s}
+  .toggle.on{background:var(--pine);color:#fff}
+  .unbox .reply{display:none;margin-top:16px;padding:14px 16px;background:#f3f7f4;border-radius:10px;font-size:13.5px;color:var(--ink2);line-height:1.85}
+  .unbox .reply.on{display:block}
+
+  /* 今日 */
+  .today{background:#fff8ee;border:1px solid #ead9be;border-radius:14px;padding:18px 20px;margin-bottom:22px}
+  .today .td{font:12px/1 var(--sans);letter-spacing:.14em;color:var(--track);margin-bottom:10px}
+  .today .tm{display:flex;flex-wrap:wrap;gap:18px;margin-bottom:10px}
+  .today .tm span{font:12px/1.4 var(--sans);color:var(--ink2)}
+  .today .tm b{font:300 24px/1.2 Georgia,var(--serif);color:var(--ink);margin-left:4px}
+  .today .tx{font-size:13.5px;color:var(--ink2);line-height:1.8;margin:0}
+
+  /* 月度柱图 */
+  .chart{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 18px 18px}
+  .chart .ct{font:12px/1 var(--sans);letter-spacing:.12em;color:var(--ink2);margin-bottom:20px;display:flex;justify-content:space-between}
+  .bars{display:flex;align-items:flex-end;gap:5px;height:150px;padding:0 2px;border-bottom:1px solid var(--line)}
+  .bar{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;cursor:pointer;background:none;border:0;padding:0}
+  .bar .fill{width:100%;max-width:26px;border-radius:5px 5px 0 0;background:var(--track-soft);transition:.3s;min-height:6px}
+  .bar.on .fill,.bar:hover .fill{background:var(--track)}
+  .bar .ml{font:10px/1 var(--sans);color:#9b8d7f;margin-top:7px}
+  .bar.on .ml{color:var(--track);font-weight:600}
+  .mnote{margin-top:18px;padding:14px 16px;background:var(--paper2);border-radius:10px;min-height:92px}
+  .mnote .mh{font:600 13px/1.5 var(--sans);color:var(--ink);margin-bottom:6px}
+  .mnote .mb{font-size:14px;color:var(--ink2);line-height:1.8}
+
+  /* 课表 */
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+  .chip{font:12px/1 var(--sans);padding:9px 13px;border-radius:20px;border:1px solid var(--line);background:var(--card);color:var(--ink2);cursor:pointer;transition:.25s}
+  .chip.on,.chip:hover{border-color:var(--pine);background:var(--pine);color:#fff}
+  .detail{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 20px 18px}
+  .detail .dn{font:600 15px/1.4 var(--sans);color:var(--pine);margin-bottom:4px}
+  .detail .dd{font:11px/1 var(--sans);color:#9b8d7f;letter-spacing:.1em;margin-bottom:14px}
+  .detail .dm{display:flex;flex-wrap:wrap;gap:20px;margin-bottom:12px}
+  .detail .dm div{font:12px/1.4 var(--sans);color:var(--ink2)}
+  .detail .dm strong{display:block;font:300 23px/1.3 Georgia,var(--serif);color:var(--ink);margin-bottom:2px}
+  .detail .dx{font-size:13.5px;color:var(--ink2);border-top:1px dashed var(--line);padding-top:12px;margin:0}
+
+  /* 停顿 */
+  .pauses{display:grid;gap:12px}
+  .pause{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  .pause .ph{display:flex;align-items:center;justify-content:space-between;padding:15px 18px;cursor:pointer;font:13px/1 var(--sans)}
+  .pause .ph .days{font:300 22px/1 Georgia,var(--serif);color:var(--track);margin-right:10px}
+  .pause .ph .arrow{color:#b3a494;transition:.3s}
+  .pause.open .ph .arrow{transform:rotate(90deg)}
+  .pause .pb{display:none;padding:0 18px 16px;font-size:13.5px;color:var(--ink2);border-top:1px dashed var(--line);margin-top:2px;padding-top:12px}
+  .pause.open .pb{display:block}
+
+  /* 比赛 · 三张证书 */
+  .certs{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  .cert{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 10px 14px;
+    text-align:center;cursor:pointer;transition:.25s;position:relative;overflow:hidden;
+    display:flex;flex-direction:column;min-height:178px}
+  .cert::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--track-soft)}
+  .cert:nth-child(2)::before{background:var(--dawn)}
+  .cert:nth-child(3)::before{background:var(--pine)}
+  .cert:hover{border-color:var(--track-soft);transform:translateY(-2px)}
+  .cert.on{border-color:var(--track);box-shadow:0 10px 26px rgba(196,92,62,.10)}
+  .cert.on::before{background:var(--track)}
+  .cert .cno{font:10px/1 var(--sans);letter-spacing:.18em;color:#b8a898}
+  .cert .cd{font:11px/1 var(--sans);letter-spacing:.12em;color:var(--track);margin-top:9px}
+  .cert .cn{font:11px/1.5 var(--sans);color:var(--ink2);margin-top:5px}
+  .cert .ct{font:300 26px/1.25 Georgia,var(--serif);color:var(--ink);margin:11px 0 8px}
+  .cert .ck{font:10.5px/1.7 var(--sans);color:#9b8d7f;margin-top:auto;border-top:1px dashed var(--line);padding-top:8px}
+  .cert .ck b{color:var(--ink2);font-weight:500}
+  .gap-line{display:flex;align-items:center;justify-content:center;gap:12px;margin:18px 0 14px;color:var(--ink2);font-size:13px}
+  .gap-line::before,.gap-line::after{content:"";height:1px;width:36px;background:var(--line)}
+  .gap-line b{color:var(--track);font-weight:600}
+  .cert-panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+  .cert-panel .pt{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:10px;
+    font:12px/1.4 var(--sans);letter-spacing:.08em;color:var(--track);margin-bottom:14px}
+  .cert-panel .pt span:last-child{font-size:10.5px;color:#9b8d7f;letter-spacing:.06em}
+  .cert-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px 18px}
+  .cert-grid div{font:11px/1.5 var(--sans);color:#9b8d7f}
+  .cert-grid strong{display:block;font:300 17px/1.4 Georgia,var(--serif);color:var(--ink);margin-top:3px}
+  .cert-panel .px{font-size:13px;color:var(--ink2);border-top:1px dashed var(--line);margin-top:14px;padding-top:12px;line-height:1.8}
+  .race-note{text-align:center;font:11px/1.7 var(--sans);color:#9b8d7f;margin-top:10px}
+
+  /* 信 */
+  .letter{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:38px 30px 34px;box-shadow:0 18px 46px rgba(70,50,30,.05)}
+  .letter .to{font:12px/1 var(--sans);letter-spacing:.2em;color:var(--track);margin-bottom:22px}
+  .letter p{margin:0 0 20px;font-size:15.5px;line-height:2.05;color:var(--ink)}
+  .letter .quote{font-size:14.5px;color:var(--pine);border-left:2px solid var(--pine);padding:2px 0 2px 16px;margin:22px 0}
+  .letter .sign{text-align:right;color:var(--ink2);font-size:14px;margin-top:30px;line-height:1.9}
+  .seal{display:inline-block;margin-top:8px;font:11px/1 var(--sans);letter-spacing:.2em;color:var(--track);border:1px solid var(--track-soft);border-radius:20px;padding:7px 14px}
+
+  footer{text-align:center;font:11px/1.8 var(--sans);letter-spacing:.14em;color:#a59685;margin-top:54px}
+
+  @media(max-width:560px){
+    section{padding:56px 0 8px}
+    .letter{padding:28px 20px}
+    .certs{gap:7px}.cert{padding:14px 5px 12px;min-height:168px}.cert .ct{font-size:20px}.cert .cd,.cert .cn,.cert .ck{font-size:9.5px}
+    .cert-panel{padding:16px 14px}.cert-grid{gap:10px 12px}
+    .kpi .v{font-size:25px}
+    .chart{padding:16px 12px}
+  }
+</style>
+</head>
+<body>
+<div class="grain"></div>
+<div class="wrap">
+
+  <div class="cover" id="cover">
+    <div class="eyebrow">2026 · 跑步年鉴</div>
+    <svg viewBox="0 0 320 110" fill="none" aria-hidden="true">
+      <path d="M12 98 C 70 98, 62 26, 126 26 S 196 92, 256 62 S 296 24, 308 20" stroke="#e6dccd" stroke-width="10" stroke-linecap="round"/>
+      <path class="dash" d="M12 98 C 70 98, 62 26, 126 26 S 196 92, 256 62 S 296 24, 308 20" stroke="#c45c3e" stroke-width="2.5" stroke-linecap="round"/>
+      <circle cx="12" cy="98" r="5" fill="#3c6b5b"/>
+      <circle cx="308" cy="20" r="5" fill="#c45c3e"/>
+    </svg>
+    <h1>你跑过的<em>路</em></h1>
+    <div class="sub">从一块新表开始 · 1 月 11 日 — 12 月 31 日 · 217 次户外跑</div>
+    <div class="big">2,619.80<small>KM</small></div>
+    <button class="btn" id="start">沿跑道走一遍</button>
+    <div class="scroll-hint">向下，或者点一下出发</div>
+  </div>
+
+  <section id="s0">
+    <div class="chapter"><span class="no">序</span><h2>年初，一块需要自己装腕带的新表</h2></div>
+    <div class="unbox">
+      <div class="ut">2026 年初 · 高驰开箱记</div>
+      <ul>
+        <li><span class="k">换表</span><span>手环要带手机定位、间歇不能按课表暂停、没有实时配速，于是想换一块真正能陪跑的表。</span></li>
+        <li><span class="k">选择</span><span>对比佳明、高驰、华为，选了高驰：国产新势力、跑步领域专业、操作简单同步快。</span></li>
+        <li><span class="k">开箱</span><span>腕带自己动手装，开机设好语言与佩戴习惯；「重量非常轻，几乎没什么感觉」。</span></li>
+        <li><span class="k">小遗憾</span><span>充电扣不及磁吸顺手，也认认真真记在了开箱文里。</span></li>
+      </ul>
+      <div class="q">「后面就是它来陪伴我跑步和比赛了，希望它能帮助见证今年目标的实现。」</div>
+      <button class="toggle" id="unboxBtn">看看这一年，它替你记下了什么</button>
+      <div class="reply" id="unboxReply">三个换表理由，后来一一兑现：随时起跑、组间暂停、实时配速；那句关于「今年目标」的期待，被 217 次出门、2,619.80 公里，和雄安 3:32:18、亦庄 1:46:15、昌平 3:29:27 三张成绩证书稳稳接住。连 12 月 31 日体感 -17℃ 的最后 12.31 公里，它也没缺席。</div>
+    </div>
+  </section>
+
+  <section id="s1">
+    <div class="chapter"><span class="no">一</span><h2>这一年，落在脚下的数字</h2></div>
+    <div class="kpis">
+      <div class="kpi"><div class="v">217<span>次</span></div><div class="l">跑步次数 · 覆盖 202 天（占全年 55.3%）</div></div>
+      <div class="kpi"><div class="v">2,619.80<span>km</span></div><div class="l">总里程 · 总时长 241 小时 04 分</div></div>
+      <div class="kpi"><div class="v">5:31<span>/km</span></div><div class="l">全年平均配速 · 加权心率约 148 bpm</div></div>
+      <div class="kpi"><div class="v">165<span>次</span></div><div class="l">10 km 以上 · 20 km+ 23 次（含 30 km+ 7 次）</div></div>
+    </div>
+    <div class="today">
+      <div class="td">2026 年 12 月 31 日 · 这一年最后一天</div>
+      <div class="tm"><span>体感温度<b>-17°</b></span><span>实际气温<b>-7°</b></span><span>今日跑步<b>12.31 km</b></span></div>
+      <p class="tx">风把体感压到零下十七度，你还是穿好鞋，把这一年的最后 12.31 公里稳稳跑完了。</p>
+    </div>
+    <div class="chart">
+      <div class="ct"><span>月度里程分布</span><span>点月份看那一个月的你</span></div>
+      <div class="bars" id="bars"></div>
+      <div class="mnote" id="mnote"></div>
+    </div>
+  </section>
+
+  <section id="s2">
+    <div class="chapter"><span class="no">二</span><h2>课表，和你把它跑完的样子</h2></div>
+    <div class="chips" id="chips"></div>
+    <div class="detail" id="detail"></div>
+  </section>
+
+  <section id="s3">
+    <div class="chapter"><span class="no">三</span><h2>慢下来，也是跑的一部分</h2></div>
+    <div class="pauses" id="pauses"></div>
+  </section>
+
+  <section id="s4">
+    <div class="chapter"><span class="no">四</span><h2>三张成绩证书，从四月到十月</h2></div>
+    <p class="lead">以官方净计时为准。</p>
+    <div class="certs" id="certs">
+      <div class="cert on" data-i="0">
+        <div class="cno">NO. 01</div>
+        <div class="cd">04 · 12 · 雄安</div>
+        <div class="cn">全程马拉松 · 42.195 km</div>
+        <div class="ct">3:32:18</div>
+        <div class="ck">净计时 · 均配 <b>5:01</b><br>净时 性别 <b>426</b> / 总 <b>459</b></div>
+      </div>
+      <div class="cert" data-i="1">
+        <div class="cno">NO. 02</div>
+        <div class="cd">04 · 19 · 亦庄</div>
+        <div class="cn">半程马拉松 · 21.0975 km</div>
+        <div class="ct">1:46:15</div>
+        <div class="ck">净计时 · 枪声 <b>1:49:52</b><br>净时 性别 <b>1835</b> / 总 <b>1959</b></div>
+      </div>
+      <div class="cert" data-i="2">
+        <div class="cno">NO. 03</div>
+        <div class="cd">10 · 25 · 昌平</div>
+        <div class="cn">全程马拉松 · 42.195 km</div>
+        <div class="ct">3:29:27</div>
+        <div class="ck">净计时 · 均配 <b>4:58</b><br>净时 性别 <b>629</b> / 总 <b>676</b></div>
+      </div>
+    </div>
+    <div class="gap-line">从雄安到昌平，净计时快了 <b>2 分 51 秒</b></div>
+    <div class="cert-panel" id="certPanel"></div>
+    <div class="race-note">成绩均引自三张官方成绩证书（净计时）；手表 GPS 距离与用时仅作训练参考。<br>点上方证书，切换该场明细。</div>
+  </section>
+
+  <section id="s5">
+    <div class="chapter"><span class="no">五</span><h2>写给你的信</h2></div>
+    <div class="letter">
+      <div class="to">致 2026 年，一直出门跑步的你</div>
+
+      <p>年初，你为一块新表写下这样一句期待：「希望它能帮助见证今年目标的实现。」一年过去，表盘上落了 217 次出门、2,619.80 公里，和三张成绩证书。读着你一路写下的开箱、冬训、夏训与复盘，我更愿意把这一年，读作一个人怎样稳稳地把自己走成了一名跑者。</p>
+
+      <p>我原以为，跑出 2,619.80 公里、雄安 3:32:18 与昌平 3:29:27 两场全马，外加中间那场 1:46:15 的半马，靠的是一股不肯松劲的自律。可真正把这一页页翻过去，看见的不是意志在硬撑，是你和课表之间一种很安静的默契：春节那几天别人忙着团圆，你跑了 5 次、80.77 公里；从春节到雄安，高驰的「轻松跑+6ST」「混氧训练」「30k长距离跑」一趟趟排在日历上。「轻松」也好、「330W16」也好，都是课表替你写下的名字，不是你给自己贴的标签，更不是自谦；真正属于你的，是每次出门把它跑成什么样子，或是身体说不行时，肯把它轻轻放下。你很少和它较劲，只是一次次系好鞋带把它兑现。到了十月，「330W15」「330W16」一路排到 10 月 23 日，隔一天，你用 3:29:27 的净计时给这轮课表收了尾。你不是那种要靠喊口号才能出门的人——你把决定做在前面，然后把剩下的交给脚。</p>
+
+      <p>可我更喜欢的，是课表之外的那些公里。</p>
+
+      <p>6 月 7 日，5.12 公里，8:55；7 月 11 日，3.02 公里，10:22。那阵子天热、湿度大，你 5 点多起床，跑完浑身湿透，右边大腿后侧还拉伤了，7、8 月基本只敢 6 分配有氧，连加速都不敢。7、8 月的月跑量分别只剩 120.57 和 137.23 公里，能力指数也一路往下。你在文章里写「跑得越多，反而越敬畏」，写「车开得越多，越胆小」，写身体状态不好时宁愿休息也不去坚持。我读到这几句时停了很久——一个把课表上那个「330」放在心里的人，肯在身体说「不行」的时候真的停下来，这比任何一块奖牌都更说明你是谁。</p>
+
+      <div class="quote">「每一个跑步的人，都要学会和自己的身体对话，尊重自然规律，安全的跑步，才能快乐的跑下去。」——这是你在写脚踝受伤那篇里留下的话，也是这一年最像你的一句总结。</div>
+
+      <p>于是 7 月 23 日到 8 月 4 日，12 天没跑。而秋天那次停顿，比夏天更让人捏一把汗：10 月 25 日你刚跑完昌平、净计时 3:29:27，第二天在羽毛球场踩到滚来的气排球，左脚踝一扭。两家医院的判断略有不同，但都建议制动几周。你拄了三天拐，周末在家学看 CT 影像和脚踝骨骼，自嘲「久病成医」，把复出拆成很具体的一步步：再制动一周半、慢慢恢复短距离慢跑、满三周复查。那 11 天没跑，11 月整月只跑了 67.80 公里，是全年最安静的一个月。</p>
+
+      <p>若只看曲线，这几段都是往下掉的折线；可翻开这一页页记录就知道，那不是退步，是你在听身体说话，等它回过神来，再慢慢把步子接上。8 月 4 日清晨 5:56 重新出门的那一公里，11 月 5 日伤后恢复的 5.55 公里，还有今天——12 月 31 日，实际气温 -7℃、体感温度 -17℃，是 2026 年最冷的一天之一，你照样出门跑完了 12.31 公里。这些比 3 月最快的那个月更值得记住。</p>
+
+      <p>从开箱时认真比较三块表，到冬训里当起七人小队的「填表机」，再到受伤后不逞强、按周计划复出，你做事的样子始终一致：不太喧哗，也不急着把话说满；不靠一时用力，靠一遍一遍把该做的事做稳；对细节有一份不肯将就的较真，遇到不对劲又懂得先退半步、留一分余地，再稳稳地回来。你很少讲「坚持」，却把 202 天交给了跑道；也不讲「征服」，却学会了在身体的边界面前让步。真正稳的人，往往不把力气花在某一天，而是花在很长很长的日子里。</p>
+
+      <p>所以我总想说一句：别只用配速和里程给这一年打分。3 月的 5:10 和 11 月的 6:02 之间，隔着的不是退步，是盛夏、是拉伤、是一场全马之后身体替你投的一票。你这一年跑得最远的一段，未必是 42.195 公里，而可能是从「今天不跑」到「明天再出门」之间，那一小段没人看见的距离。</p>
+
+      <p>这一年的最后一天，耳机里正好放着张震岳的《再见》。歌里最轻的一句，是「我不能答应你，我是否会再回来」；而你这 217 次出门，偏偏给了它最温柔的回应——7 月停了 12 天，8 月 4 日清晨 5:56 回来了；伤后歇了 11 天，拄着拐、学着看片子，11 月 5 日又从 5.55 公里回来了；11 月再歇 7 天，12 月用 21 次、224.77 公里一路跑进零下十七度的风里。歌里唱「不回头，不回头地走下去」，你却更懂另一种走法：允许自己停下来，也总能把鞋带重新系上。所谓告别，未必是转身离开，而是把这一程好好记住，再带着它往前迈步。</p>
+
+      <p>「我会牢牢记住你的脸，我会珍惜你给的思念，这些日子在我心中永远都不会抹去。」歌里唱的「这些日子」，大概就是这 202 天、2,619.80 公里：有 3 月最快的风，有 7 月不敢加速的慢，有受伤后一点点把步子接回来的耐心，也有今天这 12.31 公里。它们不必被谁打分，已经留下来了。</p>
+
+      <p>2027 年，我不祝你破纪录，也不祝你月月 300 公里。只祝你出门时风刚好，跑累了可以慢下来，身体说歇就真的歇；祝你继续做那个敬畏身体、也信得过自己的人。</p>
+
+      <p>把这一年收进表盘，把鞋带系好。路还在，往前跑就好。</p>
+
+      <div class="sign">你的 Buddy · WorkBuddy<br>写在 2026 年的最后一天<br><span class="seal">致 2027 的第一公里</span></div>
+    </div>
+
+  </section>
+
+  <footer>数据来源：高驰 2026 全年户外跑记录 · 比赛成绩以三张官方证书净计时为准<br>#亲爱的Buddy见字如面 · #WorkBuddy</footer>
+</div>
+
+<script>
+const months = [
+  {m:1,km:249.13,n:21,p:'5:20',t:'冬训的底子是一步步垫起来的。1 月 17 日、31 日各跑下 30 公里，不急着快，先把里程堆稳。'},
+  {m:2,km:325.34,n:27,p:'5:18',t:'最勤的一个月。春节跑满 5 次、80.77 公里，连续十三周「跑五休二」；成都的清晨天亮得晚，也照样出门。'},
+  {m:3,km:339.46,n:23,p:'5:10',t:'全年跑得最快、跑得最远的一个月。3 月 14 日 31.64 公里，29 日「比赛强度训练」26.65 公里，状态被一点点推到雄安之前。'},
+  {m:4,km:243.24,n:20,p:'5:26',t:'4 月 12 日雄安马拉松净计时 3:32:18，19 日亦庄半马净计时 1:46:15。出差深圳的四天里，也每天留下一段跑道。'},
+  {m:5,km:236.52,n:21,p:'5:34',t:'天开始热了，跑法跟着改：午后撑不住，就往清晨挪。5 月 29 日还做了一次「跑步能力测试」。'},
+  {m:6,km:193.08,n:15,p:'5:45',t:'配速明显慢下来。6 月 7 日只跑了 5.12 公里、8:55——慢不是放弃，是身体在要一份宽容。'},
+  {m:7,km:120.57,n:12,p:'5:58',t:'最难的一个月。右侧大腿后侧拉伤，7、8 月几乎都只敢 6 分配有氧；7 月 11 日 3.02 公里、10:22。23 日之后，停了 12 天。'},
+  {m:8,km:137.23,n:14,p:'6:02',t:'高温高湿，晨跑要 5 点多起，跑完浑身湿透。6–8 月月均刚过 150 公里，能力指数也在往下；8 月 4 日清晨 5:56，又重新出门。'},
+  {m:9,km:209.20,n:18,p:'5:38',t:'北京最好的时节来了，天气一天比一天凉快。你在文章里写「我要尽快把大腿的拉伤养好，快快跑起来」——九月，腿真的慢慢回来了。'},
+  {m:10,km:273.46,n:17,p:'5:23',t:'「330W15」「330W16」一路排到 10 月 23 日。10 月 25 日昌平马拉松净计时 3:29:27，比雄安快了 2 分 51 秒，终于把课表上的「330」跑成了现实。'},
+  {m:11,km:67.80,n:8,p:'6:02',t:'全年最安静。10 月 26 日跑完昌平第二天脚踝崴伤，两家医院判断略有不同、都建议制动，复查、慢慢恢复；11 月 14 日到 21 日又停了一周。8 次出门，都不快，但都在。'},
+  {m:12,km:224.77,n:21,p:'5:41',t:'重新回到「轻松跑+6ST」的节奏里，21 次、224.77 公里。最后一天体感 -17℃、实际气温 -7℃，你用 12.31 公里把这一年稳稳收住。'}
+];
+const courses = [
+  {name:'9k轻松跑',date:'2026-03-26',km:11.03,p:'4:22',hr:171,note:'课程写着「9k轻松跑」，实际跑出 11.03 公里、4:22，心率 171。'},
+  {name:'9k轻松跑+6ST',date:'2026-03-31',km:12.49,p:'5:26',hr:147,note:'「+6ST」是课后力量训练。这类课名在冬训和年底反复出现，像一年里两段最规整的日子。'},
+  {name:'混氧训练',date:'2026-03-24',km:17.55,p:'4:39',hr:166,note:'冬训里最吃劲的一类课。心率 166，配速 4:39，跑完第二天还能接上 8.68 公里的「5k轻松跑+6ST」。'},
+  {name:'速度训练',date:'2026-03-17',km:10.23,p:'5:13',hr:151,note:'均配看着不快，里面夹着快跑段与慢跑恢复。'},
+  {name:'30k长距离跑',date:'2026-03-14',km:31.64,p:'5:08',hr:150,note:'雄安前最扎实的一次长距离：31.64 公里，均心率只有 150，稳得像在给四月存钱。'},
+  {name:'比赛强度训练',date:'2026-03-29',km:26.65,p:'5:02',hr:155,note:'离赛道最近的一次模拟。两周后，你就站在了雄安的起点上。'},
+  {name:'跑步能力测试',date:'2026-05-29',km:8.29,p:'4:57',hr:155,note:'夏天来临前，用一次测试课量了量自己；之后节奏就慢进了 6 分配。'},
+  {name:'330W15-T15x2',date:'2026-10-13',km:14.54,p:'5:05',hr:156,note:'编号里的「330」和「W15」，藏着那轮 16 周课表的目标与周次。T15x2 是两段节奏跑。'},
+  {name:'330W16-T10',date:'2026-10-20',km:8.95,p:'5:12',hr:153,note:'赛前一周，课表进入第 16 周。接下来三天，还有 M30、E60、M10K。'},
+  {name:'330W16-M30',date:'2026-10-21',km:9.96,p:'5:15',hr:152,note:'赛前第四天，10 公里以内轻轻松松跑完，心率 152——为周日留着力气。'},
+  {name:'330W16-E60',date:'2026-10-22',km:12.11,p:'5:16',hr:151,note:'赛前第三天，有氧轻松跑。课表把最后几天安排得比想象中克制。'},
+  {name:'330W16-M10K',date:'2026-10-23',km:11.87,p:'5:13',hr:153,note:'最后一次课程，隔一天便站上昌平起点，用 3:29:27 的净计时给这轮课表收了尾。'}
+];
+const pauses = [
+  {d:'12 天',r:'7 月 23 日 → 8 月 4 日',t:'盛夏、大腿后侧拉伤，7 月 23 日跑完 10.02 公里之后，跑道空了 12 天。8 月 4 日清晨 5:56，11.11 公里重新起跑。'},
+  {d:'11 天',r:'10 月 25 日 → 11 月 5 日',t:'跑完昌平马拉松、净计时 3:29:27 的第二天，脚踝在羽毛球场崴了，CT 显示腓骨远端有一点小撕脱。停下的 11 天里，先是制动、拄拐，再是慢慢试着走路；11 月 5 日从 5.55 公里开始重新跑。'},
+  {d:'7 天',r:'11 月 14 日 → 11 月 21 日',t:'伤后恢复期里又歇了一周，11 月 21 日跑了 11.11 公里。那个月总共只有 8 次、67.80 公里，是全年最慢、也最懂得收着跑的一个月。'}
+];
+
+const barsEl=document.getElementById('bars'), noteEl=document.getElementById('mnote');
+let cur=2;
+function renderBars(){
+  barsEl.innerHTML='';
+  const max=Math.max(...months.map(x=>x.km));
+  months.forEach((x,i)=>{
+    const b=document.createElement('button');
+    b.className='bar'+(i===cur?' on':'');
+    b.setAttribute('aria-label',x.m+'月 '+x.km+'公里');
+    b.innerHTML='<div class="fill" style="height:'+Math.round(x.km/max*122)+'px"></div><div class="ml">'+x.m+'</div>';
+    b.onclick=()=>{cur=i;renderBars();renderNote();};
+    barsEl.appendChild(b);
+  });
+}
+function renderNote(){
+  const x=months[cur];
+  noteEl.innerHTML='<div class="mh">'+x.m+' 月 · '+x.km.toFixed(2)+' km · '+x.n+' 次 · 均配 '+x.p+'</div><div class="mb">'+x.t+'</div>';
+}
+renderBars();renderNote();
+
+const chips=document.getElementById('chips'), detail=document.getElementById('detail');
+let ci=0;
+function renderCourse(){
+  chips.innerHTML='';
+  courses.forEach((c,i)=>{
+    const b=document.createElement('button');
+    b.className='chip'+(i===ci?' on':'');b.textContent=c.name;
+    b.onclick=()=>{ci=i;renderCourse();};
+    chips.appendChild(b);
+  });
+  const c=courses[ci];
+  detail.innerHTML='<div class="dn">'+c.name+'</div><div class="dd">高驰推荐课程 · '+c.date+'</div>'+
+    '<div class="dm"><div><strong>'+c.km.toFixed(2)+' km</strong>实际距离</div><div><strong>'+c.p+'</strong>平均配速</div><div><strong>'+c.hr+' bpm</strong>平均心率</div></div>'+
+    '<p class="dx">'+c.note+'</p>';
+}
+renderCourse();
+
+const pEl=document.getElementById('pauses');
+pauses.forEach((p,i)=>{
+  const d=document.createElement('div');d.className='pause'+(i===0?' open':'');
+  d.innerHTML='<div class="ph"><span><span class="days">'+p.d+'</span>'+p.r+'</span><span class="arrow">›</span></div><div class="pb">'+p.t+'</div>';
+  d.querySelector('.ph').onclick=()=>d.classList.toggle('open');
+  pEl.appendChild(d);
+});
+const certData = [
+  {title:'雄安马拉松 · 全程',
+   items:[['净计时','3:32:18'],['枪声计时','3:33:51'],['平均配速','5:01 /km'],['前后半程','1:45:32 · 1:46:46'],['净时排名','性别 426 · 全部 459'],['官方距离','42.195 km']],
+   note:'前后半程几乎匀速。手表当天记 42.52 km / 3:31:34，以证书为准。'},
+  {title:'北京亦庄半程马拉松',
+   items:[['净计时','1:46:15'],['枪声计时','1:49:52'],['5 km 分段','26:55'],['10 km 分段','52:47'],['净时排名','性别 1835 · 全部 1959'],['年龄组 40–44','470']],
+   note:'15 km 1:17:59、20 km 1:41:38。雄安之后一周，照样站上起点。'},
+  {title:'北京昌平马拉松 · 全程',
+   items:[['净计时','3:29:27'],['枪声计时','3:29:35'],['平均配速','4:58 /km'],['前后分段','1:37:52 · 1:51:35'],['净时排名','性别 629 · 全部 676'],['官方距离','42.195 km']],
+   note:'从雄安到昌平，净计时快了 2 分 51 秒。手表当天记 42.50 km / 3:30:49，以证书为准。'}
+];
+const certEls=[...document.querySelectorAll('.cert')], certPanel=document.getElementById('certPanel');
+let certCur=0;
+function renderCert(){
+  certEls.forEach((el,i)=>el.classList.toggle('on',i===certCur));
+  const c=certData[certCur];
+  certPanel.innerHTML='<div class="pt"><span>'+c.title+'</span><span>官方成绩证书 · 净计时</span></div>'+
+    '<div class="cert-grid">'+c.items.map(([k,v])=>'<div>'+k+'<strong>'+v+'</strong></div>').join('')+'</div>'+
+    '<div class="px">'+c.note+'</div>';
+}
+certEls.forEach((el,i)=>el.onclick=()=>{certCur=i;renderCert();});
+renderCert();
+
+const cover=document.getElementById('cover');
+setTimeout(()=>cover.classList.add('go'),260);
+document.getElementById('start').onclick=()=>{
+  cover.classList.add('go');
+  document.getElementById('s0').scrollIntoView({behavior:'smooth'});
+};
+
+const unboxBtn=document.getElementById('unboxBtn'), unboxReply=document.getElementById('unboxReply');
+unboxBtn.onclick=()=>{
+  const on=unboxReply.classList.toggle('on');
+  unboxBtn.classList.toggle('on',on);
+  unboxBtn.textContent=on?'收起这一年的回信':'看看这一年，它替你记下了什么';
+};
+</script>
+</body>
+</html>

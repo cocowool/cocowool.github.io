@@ -19,7 +19,7 @@ _%>
     <nav class="nav" id="site-nav">
       <%_ Object.keys(menu).forEach(function (name) { _%>
         <%_ if (!menu[name]) return; _%>
-        <a href="<%- url_for(menu[name]) %>"<%= is_current(menu[name]) ? ' class="is-active"' : '' %>><%= name %></a>
+        <a href="<%- url_for(menu[name]) %>"<%- is_current(menu[name]) ? ' class="is-active"' : '' %>><%= name %></a>
       <%_ }); _%>
     </nav>
   </div>

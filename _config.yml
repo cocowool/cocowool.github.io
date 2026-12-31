@@ -29,6 +29,7 @@ category_dir: categories
 code_dir: downloads/code
 i18n_dir: :lang
 skip_render:
+  - 'h5/**'   # 独立互动 H5 页面原样输出，不套主题 layout
 
 # Writing
 new_post_name: :title.md # File name of new posts
