@@ -6,7 +6,7 @@
   --card: #FFFFFF;
   --ink: #1C1815;
   --ink-2: #5A5148;
-  --ink-3: #8C8278;
+  --ink-3: #756B61; /* 次要文字：4.91:1 on --paper，达到 WCAG AA */
   --ink-4: #B3AAA0;
   /* 线条 */
   --line: #DED5C3;
@@ -1025,15 +1025,37 @@ button {
 }
 .toc li a {
   display: block;
+  position: relative;
   font-size: 14px;
   line-height: 1.7;
   color: var(--ink-2);
-  transition: color 0.18s ease;
+  padding: 2px 8px 2px 10px;
+  border-radius: 4px;
+  transition: color 0.18s ease, background 0.18s ease;
+}
+.toc li a::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  width: 3px;
+  height: 15px;
+  border-radius: 2px;
+  background: var(--accent);
+  transform: translateY(-50%) scaleY(0);
+  opacity: 0;
+  transition: opacity 0.18s ease, transform 0.18s ease;
 }
 .toc li a:hover, .toc li a.is-active {
-  color: var(--accent);
+  color: var(--accent-deep);
+  background: var(--accent-wash);
 }
-.toc > ol > li:hover::before {
+.toc li a:hover::before, .toc li a.is-active::before {
+  opacity: 1;
+  transform: translateY(-50%) scaleY(1);
+}
+.toc > ol > li:hover::before,
+.toc > ol > li:has(> a.is-active)::before {
   color: var(--accent);
 }
 .toc .toc-child,
@@ -1055,6 +1077,10 @@ button {
 .toc ol ol li a {
   font-size: 13px;
   color: var(--ink-3);
+}
+.toc .toc-child li a.is-active,
+.toc ol ol li a.is-active {
+  color: var(--accent-deep);
 }
 
 /* ---------------------------------------------------------------- 页头 --- */
